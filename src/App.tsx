@@ -1,8 +1,9 @@
 import { useState } from "react";
+import ProfileInfoSection from "./components/ProfileInfoSection";
 import "./App.css";
 
 function App() {
-  return <div> Hello Tom</div>;
+  return <ProfileInfoSection></ProfileInfoSection>;
 }
 
 export default App;
