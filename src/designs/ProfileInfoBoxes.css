@@ -7,17 +7,30 @@
         box-shadow: 3px 10px 2px rgba(0,0,0,0.5);
 
         font-family: "BBH Bogle", sans-serif;
-        font-weight: 400;
-        font-style: normal;
-        letter-spacing: 0px;
         text-shadow: 0px 5px 2px rgba(0, 0, 0, 0.2);;
-        -webkit-text-stroke: 1px whitesmoke;
-        paint-order: stroke fill;;
 
         display: flex;
-        flex-grow: 1;
+        flex-grow: inherit;
         align-items: center;
         justify-content: center;
 
-        padding: 15px;
+        padding: 5%;
+}
+
+.profilePictureBox
+{
+        background-color: whitesmoke;
+        border-radius: 4px;
+
+        flex:1;
+
+        padding: 4%;
+}
+
+.profilePicture{
+        aspect-ratio: 1/1;
+
+        width: auto;
+        max-width: 100%;
+        object-fit: cover;
 }

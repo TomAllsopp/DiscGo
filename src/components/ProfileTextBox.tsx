@@ -1,6 +1,6 @@
 import React from "react";
 import type { ReactNode } from "react";
-import "../designs/ProfileTextBox.css";
+import "../designs/ProfileInfoBoxes.css";
 
 interface ProfileTextBoxProps {
   children: ReactNode;
@@ -10,28 +10,18 @@ interface ProfileTextBoxProps {
 function ProfileTextBox({ children, bIsTextBoxTitle }: ProfileTextBoxProps) {
   //Format= [isTitleBox] : [isNotTitleBox]
   const TextType = bIsTextBoxTitle ? "h1" : "h5";
-  const boxMinHeight = bIsTextBoxTitle ? "" : "max-content";
-  const boxMaxHeight = bIsTextBoxTitle ? "120px" : "max-content";
-  const boxMinWidth = bIsTextBoxTitle ? "300px" : "max-content";
-  const boxMaxWidth = bIsTextBoxTitle ? "300px" : "max-content";
+  //const boxMinHeight = bIsTextBoxTitle ? "" : "max-content";
+  //const boxMaxHeight = bIsTextBoxTitle ? "120px" : "100%";
+  //const boxMinWidth = bIsTextBoxTitle ? "300px" : "max-content";
+  //const boxMaxWidth = bIsTextBoxTitle ? "300px" : "max-content";
 
   return (
     <div className="profileTextBox">
-      <div className="container text-center">
-        {/*Title Text*/}
-        <TextType
-          className="TextBoxTitle"
-          style={{
-            //minHeight: boxMinHeight,
-            maxHeight: boxMaxHeight,
-            //minWidth: boxMinWidth,
-            //maxWidth: boxMaxWidth,
-          }}
-        >
-          {" "}
-          {children}{" "}
-        </TextType>
-      </div>
+        <TextType className="TextBoxTitle" style={{
+          flexGrow: bIsTextBoxTitle ? 0:1,
+          aspectRatio: bIsTextBoxTitle ? 3/1 : 2/1
+        }}>{children}</TextType>
+        {/*<button className="btn btn-primary" onClick={()=>console.log(bIsTextBoxTitle)}>Test</button>*/}
     </div>
   );
 }
