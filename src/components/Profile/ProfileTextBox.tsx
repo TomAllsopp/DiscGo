@@ -1,6 +1,6 @@
 import React from "react";
 import type { ReactNode } from "react";
-import "../designs/ProfileInfoBoxes.css";
+import "../../designs/Profile/ProfileInfoBoxes.css";
 
 interface ProfileTextBoxProps {
   children: ReactNode;
@@ -17,11 +17,16 @@ function ProfileTextBox({ children, bIsTextBoxTitle }: ProfileTextBoxProps) {
 
   return (
     <div className="profileTextBox">
-        <TextType className="TextBoxTitle" style={{
-          flexGrow: bIsTextBoxTitle ? 0:1,
-          aspectRatio: bIsTextBoxTitle ? 3/1 : 2/1
-        }}>{children}</TextType>
-        {/*<button className="btn btn-primary" onClick={()=>console.log(bIsTextBoxTitle)}>Test</button>*/}
+      <TextType
+        className="TextBoxTitle"
+        style={{
+          flexGrow: bIsTextBoxTitle ? 0 : 1,
+          aspectRatio: bIsTextBoxTitle ? 3 / 1 : 2 / 1,
+        }}
+      >
+        {children}
+      </TextType>
+      {/*<button className="btn btn-primary" onClick={()=>console.log(bIsTextBoxTitle)}>Test</button>*/}
     </div>
   );
 }

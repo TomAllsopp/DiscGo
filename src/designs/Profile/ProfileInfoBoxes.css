@@ -17,20 +17,40 @@
         padding: 5%;
 }
 
+.profileTextSquashed{
+        font-family: "BBH Bogle", sans-serif;
+        text-shadow: 0px 5px 2px rgba(0, 0, 0, 0.3);;
+        color: white;
+        margin-top: 5%;;
+}
+
+.profileGameListCard{
+
+        background-color: #82CAC7;
+        border-radius: 4px;
+        box-shadow: 3px 10px 2px rgba(0,0,0,0.5);
+
+        font-family: "BBH Bogle", sans-serif;
+        text-shadow: 0px 5px 2px rgba(0, 0, 0, 0.2);;
+}
+
 .profilePictureBox
 {
         background-color: whitesmoke;
-        border-radius: 4px;
+        border-radius: 8px;
+                box-shadow: 3px 10px 2px rgba(0,0,0,0.5);
 
         flex:1;
 
-        padding: 4%;
+        padding: 2%;
 }
 
 .profilePicture{
         aspect-ratio: 1/1;
 
-        width: auto;
-        max-width: 100%;
-        object-fit: cover;
+       width: 100%;
+       height: 100%;
+
 }
+
+
