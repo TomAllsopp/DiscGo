@@ -1,6 +1,18 @@
 import React from "react";
 import MainPageSectionBlocks from "./MainPageSectionBlocks";
 import MainPageDescriptionBlock from "./MainPageDescriptionBlock";
+import InteractableGameCover from "../General/InteractableGameCover";
+import InterfaceExampleBlock from "./InterfaceExampleBlock";
+//
+import InterfaceEAC1 from "./InterfaceEAC1";
+import InterfaceEAC2 from "./InterfaceEAC2";
+import InterfaceEAC3 from "./InterfaceEAC3";
+import InterfaceEBC1 from "./InterfaceEBC1";
+import InterfaceEBC2 from "./InterfaceEBC2";
+import InterfaceEBC3 from "./InterfaceEBC3";
+import InterfaceECC1 from "./InterfaceECC1";
+import InterfaceECC2 from "./InterfaceECC2";
+import InterfaceECC3 from "./InterfaceECC3";
 
 function MainPage() {
   let questionnaireLink =
@@ -9,7 +21,7 @@ function MainPage() {
   return (
     <div className="container">
       <div className="row">
-        <MainPageSectionBlocks>
+        <MainPageSectionBlocks bIsHeading={true}>
           {" "}
           UI & UX Project: Paired Artefact Presentation Website
         </MainPageSectionBlocks>
@@ -24,14 +36,78 @@ function MainPage() {
           Thank you for taking the time to engage with study!{" "}
         </MainPageDescriptionBlock>
       </div>
-      <div className="row">
-        <MainPageSectionBlocks> Interface Example A</MainPageSectionBlocks>
+      <div className="row mt-5 mb-4">
+        <MainPageSectionBlocks bIsHeading={true}>
+          {" "}
+          Interface Example A
+        </MainPageSectionBlocks>
       </div>
       <div className="row">
-        <MainPageSectionBlocks> Interface Example B</MainPageSectionBlocks>
+        {/*This row will be used for the Examples A Interfaces, which are a showcase of the profile page*/}
+        <div className="col">
+          <InterfaceExampleBlock exampleInterfaceClass={InterfaceEAC1}>
+            {" "}
+            Category A
+          </InterfaceExampleBlock>
+        </div>
+        <div className="col">
+          <InterfaceExampleBlock exampleInterfaceClass={InterfaceEAC2}>
+            Category B
+          </InterfaceExampleBlock>
+        </div>
+        <div className="col">
+          <InterfaceExampleBlock exampleInterfaceClass={InterfaceEAC3}>
+            Category C
+          </InterfaceExampleBlock>
+        </div>
+      </div>
+      <div className="row mt-5 mb-4">
+        <MainPageSectionBlocks bIsHeading={true}>
+          {" "}
+          Interface Example B
+        </MainPageSectionBlocks>
       </div>
       <div className="row">
-        <MainPageSectionBlocks> Interface Example C</MainPageSectionBlocks>
+        {/*This row will be used for the Examples B Interfaces, which are a showcase of the search page*/}
+        <div className="col">
+          <InterfaceExampleBlock exampleInterfaceClass={InterfaceEBC1}>
+            Category A
+          </InterfaceExampleBlock>
+        </div>
+        <div className="col">
+          <InterfaceExampleBlock exampleInterfaceClass={InterfaceEBC2}>
+            Category B
+          </InterfaceExampleBlock>
+        </div>
+        <div className="col">
+          <InterfaceExampleBlock exampleInterfaceClass={InterfaceEBC3}>
+            Category C
+          </InterfaceExampleBlock>
+        </div>
+      </div>
+      <div className="row mt-5 md-4">
+        <MainPageSectionBlocks bIsHeading={true}>
+          {" "}
+          Interface Example C
+        </MainPageSectionBlocks>
+      </div>
+      <div className="row">
+        {/*This row will be used for the Examples A Interfaces, which are a showcase of 'logging' page'*/}
+        <div className="col">
+          <InterfaceExampleBlock exampleInterfaceClass={InterfaceECC1}>
+            Category A
+          </InterfaceExampleBlock>
+        </div>
+        <div className="col">
+          <InterfaceExampleBlock exampleInterfaceClass={InterfaceECC2}>
+            Category B
+          </InterfaceExampleBlock>
+        </div>
+        <div className="col">
+          <InterfaceExampleBlock exampleInterfaceClass={InterfaceECC3}>
+            Category C
+          </InterfaceExampleBlock>
+        </div>
       </div>
     </div>
   );

@@ -1,0 +1,14 @@
+.interfaceExampleContainer{
+    background-color: #0C1B1C;
+    border-radius: 15px;
+
+    margin-top: 5%;
+    
+
+    height: 800px;
+    aspect-ratio: 9/19;
+
+    margin: 5% auto 5% auto;
+
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.75);
+}
