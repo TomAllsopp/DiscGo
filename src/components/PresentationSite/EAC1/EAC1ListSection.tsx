@@ -1,0 +1,50 @@
+import React from "react";
+import { type ReactNode } from "react";
+import "./EAC1.css";
+import "../Skeuomorphic/Skeuomorphic.css";
+
+interface EAC1ListSectionProps {
+  children: ReactNode;
+  gameSRC1: string;
+  gameSRC2: string;
+  gameSRC3: string;
+}
+
+function EAC1ListSection({
+  children,
+  gameSRC1,
+  gameSRC2,
+  gameSRC3,
+}: EAC1ListSectionProps) {
+  return (
+    <div className="eac1Container m-0">
+      <div className="eac1ListContainer m-0">
+        <div className="row mt-2">
+          <h2 className="eac1ListTitle"> {children} </h2>
+        </div>
+        <div className="row mt-1">
+          <div className="col">
+            {/*This is where gameSRC1 will be*/}
+            <div className="skeuomorphImageWrapper">
+              <img src={gameSRC1} className="skeuomorphGameIcon"></img>
+            </div>
+          </div>
+          <div className="col">
+            {/*This is where gameSRC2 will be*/}
+            <div className="skeuomorphImageWrapper">
+              <img src={gameSRC2} className="skeuomorphGameIcon"></img>
+            </div>
+          </div>
+          <div className="col">
+            {/*This is where gameSRC3 will be*/}
+            <div className="skeuomorphImageWrapper">
+              <img src={gameSRC3} className="skeuomorphGameIcon"></img>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  );
+}
+
+export default EAC1ListSection;

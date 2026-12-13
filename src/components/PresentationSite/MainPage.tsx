@@ -4,15 +4,15 @@ import MainPageDescriptionBlock from "./MainPageDescriptionBlock";
 import InteractableGameCover from "../General/InteractableGameCover";
 import InterfaceExampleBlock from "./InterfaceExampleBlock";
 //
-import InterfaceEAC1 from "./InterfaceEAC1";
-import InterfaceEAC2 from "./InterfaceEAC2";
-import InterfaceEAC3 from "./InterfaceEAC3";
-import InterfaceEBC1 from "./InterfaceEBC1";
-import InterfaceEBC2 from "./InterfaceEBC2";
-import InterfaceEBC3 from "./InterfaceEBC3";
-import InterfaceECC1 from "./InterfaceECC1";
-import InterfaceECC2 from "./InterfaceECC2";
-import InterfaceECC3 from "./InterfaceECC3";
+import InterfaceEAC1 from "./EAC1/InterfaceEAC1";
+import InterfaceEAC2 from "./EAC2/InterfaceEAC2";
+import InterfaceEAC3 from "./EAC3/InterfaceEAC3";
+import InterfaceEBC1 from "./EBC1/InterfaceEBC1";
+import InterfaceEBC2 from "./EBC2/InterfaceEBC2";
+import InterfaceEBC3 from "./EBC3/InterfaceEBC3";
+import InterfaceECC1 from "./ECC1/InterfaceECC1";
+import InterfaceECC2 from "./ECC2/InterfaceECC2";
+import InterfaceECC3 from "./ECC3/InterfaceECC3";
 
 function MainPage() {
   let questionnaireLink =
