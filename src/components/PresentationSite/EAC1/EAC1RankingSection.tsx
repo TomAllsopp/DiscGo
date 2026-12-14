@@ -1,5 +1,5 @@
 import React from "react";
-import GameIconCartridge from "../Skeuomorphic/GameIconCartridge";
+import GameIconCartridge from "../PhilosophySkeuomorphic/GameIconCartridge";
 import "./EAC1.css";
 
 interface EAC1RankingSectionProps {

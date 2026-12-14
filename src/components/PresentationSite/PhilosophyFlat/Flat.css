@@ -1,0 +1,232 @@
+.cartridgeContainer{
+    position: relative;
+    border-bottom-left-radius: 4px;
+    border-bottom-right-radius: 4px;
+    overflow: hidden;
+    display : flex;
+    width: 100%;
+}
+
+.cartridgeContainer::after{
+    content:"";
+    position: absolute;
+    inset: 0;
+    border: 5px solid rgba(255, 255, 255, 0.4);
+    border-top: none;
+    pointer-events: none;
+
+        animation: containerShimmer 4s ease-in-out infinite;
+}
+
+@keyframes containerShimmer {
+    0%, 100%{
+        opacity: 0.1;
+    }
+    50%{
+        opacity: 0.4;
+    }
+}
+
+.cartridgeBox{
+    position: relative;
+}
+
+.cartridgeBox::after{
+    content:"";
+    position: absolute;
+    inset: 0;
+    border: 2px solid rgba(255, 255, 255, 0.25);
+
+    border-top: none;
+    pointer-events: none;
+
+    animation: borderShimmer 4s ease-in-out infinite;
+}
+
+@keyframes borderShimmer {
+    0%, 100%{
+        opacity: 0.2;
+    }
+    50%{
+        opacity: 0.85;
+    }
+}
+
+.flatImageWrapper{
+
+    height: 100%;
+    aspect-ratio: 10.1/16;
+    margin: auto;
+    position: relative;
+    z-index: 1;
+    border-radius: 2px;
+    
+    overflow: hidden;  
+}
+
+.flatImageWrapper::after{
+    content:"";
+    position: absolute;
+    inset: 0;
+    border: 3px solid rgba(255, 255, 255, 1);
+    border-radius: 2px;
+    pointer-events: none;
+
+    animation: flatBorderShimmer 4s ease-in-out infinite;
+}
+
+@keyframes flatBorderShimmer {
+    0%, 100%{
+        opacity: 0.4;
+    }
+    50%{
+        opacity: 0.85;
+    }
+}
+
+.flatGameUnit{
+    width: 100%;
+    border-radius: 4px;
+    scale: 1.0;
+    display: flex;
+    flex-direction: column;
+    position:relative;
+}
+
+
+.flatGameUnit::after{
+    content:"";
+    position: absolute;
+    inset: 0;
+    border: 4px solid var(--rarity-color, solid);
+    border-radius: inherit;
+    pointer-events: none;
+
+    animation: flatGameUnitShimmer 3s ease-in-out infinite;
+}
+
+@keyframes flatGameUnitShimmer {
+    0%, 100%{
+        opacity: 0.4;
+    }
+    50%{
+        opacity: 0.85;
+    }
+}
+
+.flatGameIconWhite{
+    width: 100%;
+    height: 100%;
+    aspect-ratio: 10/16;
+    border-radius: 4px;
+    position: relative;
+    border: 4px solid rgb(255, 255, 255)    
+}
+
+.flatGameIconBlack{
+    width: 100%;
+    height: 100%;
+    aspect-ratio: 10/16;
+    border-radius: 4px;
+    position: relative;
+    border: 3px solid rgb(1, 1, 1)    
+}
+
+
+/*This is for the floating menu*/
+/*This is for the floating menu*/
+/*This is for the floating menu*/
+
+@import url('https://fonts.googleapis.com/css2?family=BBH+Bogle&family=Holtwood+One+SC&display=swap');
+.flatFloatingMenu{
+    background-color: #ffffff;
+    font-family: "BBH Bogle", sans-serif;
+    margin-top: -125px;
+    height: 50px;
+    position: sticky;
+    bottom: 50px;
+    width: 100%;
+    z-index: 100;
+    border-radius: 8px;
+
+    display: flex;
+    flex-direction: row;
+
+    align-items: center;
+    justify-content: space-evenly;
+
+    padding: 2%;
+}
+
+.flatFloatingButton{
+    background-color: rgb(194, 194, 194);
+            font-size: medium;
+    border-radius: 4px;
+
+    margin-right: 3px;
+    margin-left: 3px;
+
+    align-content: center;
+    text-align: center;
+}
+
+.flatLogButtonWrapper{
+    background: linear-gradient(to top right,#b5e8d8, #9a97d5);
+
+
+    color: rgba(255, 255, 255, 0.5);
+    text-align: center;
+    font-size: xx-large;
+
+    position: relative;
+
+    border-radius: 100%;
+    
+
+    align-content: center;
+
+    height: 100px;
+    aspect-ratio: 1/1;
+    z-index: 10;
+
+
+}
+
+.flatLogButtonTextScale{
+    scale: 2;
+    margin: auto;
+    padding: 0;
+    font-family:Arial, Helvetica, sans-serif;
+    font-weight: bold;
+
+}
+
+.flatLogButtonWrapper::after{
+    content:"";
+    position: absolute;
+    inset: 0;
+    border-radius: 100%;
+    pointer-events: none;
+
+        padding: 5px;
+    border-radius: inherit;
+
+    background: radial-gradient(circle at bottom right, rgba(0, 183, 31, .75), rgba(218, 0, 0,.75));
+
+    -webkit-mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0);
+    -webkit-mask-composite: xor;
+    mask-composite: exclude;
+
+    pointer-events: none;
+
+    animation: borderShimmer 3s ease-in-out infinite;
+}
+
+@keyframes borderShimmer {
+    0%, 100%{
+        opacity: 0.2;
+    }
+    50%{
+        opacity: 0.45;
+    }
+}

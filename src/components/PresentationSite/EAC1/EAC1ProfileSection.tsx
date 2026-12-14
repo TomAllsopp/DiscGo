@@ -1,5 +1,5 @@
 import React from "react";
-import CartridgeRectangle from "../Skeuomorphic/CartridgeRectangle";
+import CartridgeRectangle from "../PhilosophySkeuomorphic/CartridgeRectangle";
 import "./EAC1.css";
 
 function EAC1ProfileSection() {

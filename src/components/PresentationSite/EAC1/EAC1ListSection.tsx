@@ -1,13 +1,14 @@
 import React from "react";
 import { type ReactNode } from "react";
 import "./EAC1.css";
-import "../Skeuomorphic/Skeuomorphic.css";
+import "../PhilosophySkeuomorphic/Skeuomorphic.css";
 
 interface EAC1ListSectionProps {
   children: ReactNode;
   gameSRC1: string;
   gameSRC2: string;
   gameSRC3: string;
+  endPaddingSize: number;
 }
 
 function EAC1ListSection({
@@ -15,9 +16,13 @@ function EAC1ListSection({
   gameSRC1,
   gameSRC2,
   gameSRC3,
+  endPaddingSize,
 }: EAC1ListSectionProps) {
   return (
-    <div className="eac1Container m-0">
+    <div
+      className="eac1Container m-0"
+      style={{ paddingBottom: endPaddingSize }}
+    >
       <div className="eac1ListContainer m-0">
         <div className="row mt-3">
           <h2 className="eac1ListTitle"> {children} </h2>

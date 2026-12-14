@@ -1,0 +1,163 @@
+.eac2Container{
+    display: flex;
+    flex-direction: column;
+     gap: 30px;
+     padding-left: 15px;
+     padding-right: 15px;
+}
+
+/*this section is for the profile*/
+/*this section is for the profile*/
+/*this section is for the profile*/
+@import url('https://fonts.googleapis.com/css2?family=BBH+Bogle&family=Holtwood+One+SC&display=swap');
+
+.flatProfileTextContainer{
+    color: white;
+
+    font-family: "BBH Bogle", sans-serif;
+    text-align: center;
+
+    min-height:50px;
+
+    margin-top: 10%;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    padding: 8%;
+
+    position: relative;
+}
+
+
+
+@keyframes textBorderShimmer {
+    0%, 100%{
+        opacity: 0.4;
+    }
+    50%{
+        opacity: 0.85;
+    }
+}
+
+@keyframes borderShimmer {
+    0%, 100%{
+        opacity: 0.4;
+    }
+    50%{
+        opacity: 0.85;
+    }
+}
+
+.eac2ProfilePictureWrapper{
+    width: 100%;
+    height: 100%;
+    position: relative;
+    border-radius: 8px;
+}
+
+.eac2ProfilePictureWrapper::after{
+    content:"";
+    position:absolute;
+    inset:0;
+
+    padding: 5px;
+    border-radius: inherit;
+
+    background: radial-gradient(circle at top left, rgb(0, 183, 31), rgb(218, 0, 0));
+
+    -webkit-mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0);
+    -webkit-mask-composite: xor;
+    mask-composite: exclude;
+
+    pointer-events: none;
+
+        animation: listTextBorderShimmer 4s ease-in-out infinite;
+}
+
+.eac2ProfilePicture{    
+    width: inherit;
+    height: inherit;
+    object-fit: cover;
+    object-position: top center;
+    display: block;
+
+    border-radius: inherit;
+
+        position:relative;
+}
+
+/*this section is for lists*/
+/*this section is for lists*/
+/*this section is for lists*/
+.eac2ListContainer{
+    background-color: #066d6a;
+    border-radius: 8px;
+    padding: 0;
+    margin:0;
+
+    font-family: "BBH Bogle", sans-serif;
+
+    height: 100%;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    position: relative;
+    color: white;
+}
+
+.eac2ListContainer::after{
+    content:"";
+    position: absolute;
+    inset: 0;
+    
+    padding: 5px;
+    border-radius: inherit;
+    background: radial-gradient(circle at top left, rgb(0, 183, 31), rgb(218, 0, 0));
+
+    -webkit-mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0);
+    -webkit-mask-composite: xor;
+    mask-composite: exclude;
+
+    pointer-events: none;
+
+    animation: listTextBorderShimmer 4s ease-in-out infinite;
+}
+
+@keyframes listTextBorderShimmer {
+    0%, 100%{
+        opacity: 0.4;
+    }
+    50%{
+        opacity: 0.85;
+    }
+}
+
+/*this section is for ranking*/
+/*this section is for ranking*/
+/*this section is for ranking*/
+
+.eac2RankingContainer{
+    margin-bottom: 0%;
+    margin-top: 0%;
+    z-index: 1;
+    scale: 1.2;
+}
+
+.eac2RankingGold{
+    translate: 0 0;
+    z-index: 3;
+}
+
+.eac2RankingSilver{
+    translate: 15% 0%;
+    scale: 0.9;
+    z-index: 2;
+}
+.eac2RankingBronze{
+    translate: -15% 0%;
+    scale: .9; 
+    z-index: 1;
+}
