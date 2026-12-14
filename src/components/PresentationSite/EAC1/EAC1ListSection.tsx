@@ -19,10 +19,10 @@ function EAC1ListSection({
   return (
     <div className="eac1Container m-0">
       <div className="eac1ListContainer m-0">
-        <div className="row mt-2">
+        <div className="row mt-3">
           <h2 className="eac1ListTitle"> {children} </h2>
         </div>
-        <div className="row mt-1">
+        <div className="row m-0 mb-3">
           <div className="col">
             {/*This is where gameSRC1 will be*/}
             <div className="skeuomorphImageWrapper">

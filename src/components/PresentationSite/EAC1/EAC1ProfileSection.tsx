@@ -4,7 +4,7 @@ import "./EAC1.css";
 
 function EAC1ProfileSection() {
   return (
-    <div className="eac1Container p-0 m-0">
+    <div className="eac1Container p-0 mt-5">
       <div className="row gap-1 align-items-stretch">
         <div className="col d-flex flex-column">
           {/*This is where the profile picture will be*/}

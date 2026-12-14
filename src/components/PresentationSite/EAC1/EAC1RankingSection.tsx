@@ -1,4 +1,6 @@
 import React from "react";
+import GameIconCartridge from "../Skeuomorphic/GameIconCartridge";
+import "./EAC1.css";
 
 interface EAC1RankingSectionProps {
   goldRankColor: string;
@@ -7,6 +9,7 @@ interface EAC1RankingSectionProps {
   goldRankSRC: string;
   silverRankSRC: string;
   bronzeRankSRC: string;
+  cartridgeDefault: string;
 }
 
 function EAC1RankingSection({
@@ -16,21 +19,38 @@ function EAC1RankingSection({
   silverRankSRC,
   bronzeRankSRC,
   bronzeRankColor,
+  cartridgeDefault,
 }: EAC1RankingSectionProps) {
   return (
-    <div className="eac1Container p-0 m-0">
-      <div
-        style={{
-          backgroundColor: "#ffffff",
-          height: 200,
-          alignContent: "center",
-          justifyContent: "center",
-          display: "flex",
-          flexGrow: 1,
-        }}
-      >
-        {" "}
-        {goldRankColor}
+    <div className="eac1Container p-0">
+      <div className="row eac1RankingContainer">
+        <div className="col eac1RankingSilver">
+          <GameIconCartridge
+            gameSRC={silverRankSRC}
+            gameDefault={cartridgeDefault}
+            gameRarity={silverRankColour}
+            cartridgeHeight={20}
+            cartridgeTiling={5}
+          />
+        </div>
+        <div className="col eac1RankingGold">
+          <GameIconCartridge
+            gameSRC={goldRankSRC}
+            gameDefault={cartridgeDefault}
+            gameRarity={goldRankColor}
+            cartridgeHeight={20}
+            cartridgeTiling={5}
+          />
+        </div>
+        <div className="col eac1RankingBronze">
+          <GameIconCartridge
+            gameSRC={bronzeRankSRC}
+            gameDefault={cartridgeDefault}
+            gameRarity={bronzeRankColor}
+            cartridgeHeight={20}
+            cartridgeTiling={5}
+          />
+        </div>
       </div>
     </div>
   );
