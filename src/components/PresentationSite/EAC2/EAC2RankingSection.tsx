@@ -1,4 +1,3 @@
-import React from "react";
 import "./EAC2.css";
 import RankedGameIcon from "../PhilosophyFlat/RankedGameIcon";
 

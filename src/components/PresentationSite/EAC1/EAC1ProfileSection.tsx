@@ -1,4 +1,3 @@
-import React from "react";
 import CartridgeRectangle from "../PhilosophySkeuomorphic/CartridgeRectangle";
 import "./EAC1.css";
 

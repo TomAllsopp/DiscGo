@@ -1,4 +1,3 @@
-import React from "react";
 import "./Skeuomorphic.css";
 import SkeuomorphicLogButton from "./SkeuomorphicLogButton";
 

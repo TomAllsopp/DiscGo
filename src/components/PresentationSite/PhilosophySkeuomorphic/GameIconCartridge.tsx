@@ -1,4 +1,3 @@
-import React from "react";
 import CartridgeRectangle from "./CartridgeRectangle";
 
 interface GameIconCartridgeProps {

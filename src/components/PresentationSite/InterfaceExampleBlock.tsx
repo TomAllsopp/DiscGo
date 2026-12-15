@@ -1,8 +1,4 @@
-import React, {
-  type ComponentClass,
-  type ComponentType,
-  type ReactNode,
-} from "react";
+import { type ComponentType, type ReactNode } from "react";
 import MainPageSectionBlocks from "./MainPageSectionBlocks";
 import "../../designs/MainPage/InterfaceExamples.css";
 

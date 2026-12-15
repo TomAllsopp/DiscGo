@@ -1,4 +1,3 @@
-import React from "react";
 import { type ReactNode } from "react";
 import "./EAC1.css";
 import "../PhilosophySkeuomorphic/Skeuomorphic.css";

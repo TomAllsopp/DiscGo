@@ -1,4 +1,3 @@
-import React from "react";
 import "../../designs/Profile/ProfileInfoBoxes.css";
 
 interface ProfileInfoPictureProps {

@@ -1,5 +1,3 @@
-import React from "react";
-import { ReactNode } from "react";
 import "../../designs/General/InteractableGames.css";
 
 interface InteractableGameCoverProps {
@@ -12,8 +10,8 @@ interface InteractableGameCoverProps {
 function InteractableGameCover({
   gameName,
   gameCover,
-  bLogState,
-  logDate,
+  /*bLogState*/
+  /*logDate*/
 }: InteractableGameCoverProps) {
   return (
     <button

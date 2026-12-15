@@ -1,4 +1,3 @@
-import React from "react";
 import { type ReactNode } from "react";
 import "./EAC3.css";
 import "../PhilosophyGlass/Glass.css";

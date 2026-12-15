@@ -1,4 +1,3 @@
-import React from "react";
 import GameIconCartridge from "../PhilosophySkeuomorphic/GameIconCartridge";
 import "./EAC3.css";
 

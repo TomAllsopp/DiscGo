@@ -1,4 +1,3 @@
-import React from "react";
 import ProfileTextBox from "./ProfileTextBox";
 import ProfileInfoPicture from "./ProfileInfoPicture";
 import "../../designs/Profile/ProfileInfoSection.css";

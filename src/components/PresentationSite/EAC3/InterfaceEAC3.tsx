@@ -1,5 +1,3 @@
-import React from "react";
-
 import SkeuomorphicFloatingMenu from "../PhilosophySkeuomorphic/SkeuomorphicFloatingMenu";
 import EAC3ProfileSection from "./EAC3ProfileSection";
 import EAC3ListSection from "./EAC3ListSection";

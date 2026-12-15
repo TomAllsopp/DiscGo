@@ -1,4 +1,3 @@
-import React from "react";
 import "./EAC2.css";
 
 function EAC2ProfileSection() {

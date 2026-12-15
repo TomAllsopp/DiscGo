@@ -1,4 +1,3 @@
-import React from "react";
 import "./Flat.css";
 import FlatLogButton from "./FlatLogButton";
 

@@ -1,7 +1,5 @@
-import React from "react";
 import MainPageSectionBlocks from "./MainPageSectionBlocks";
 import MainPageDescriptionBlock from "./MainPageDescriptionBlock";
-import InteractableGameCover from "../General/InteractableGameCover";
 import InterfaceExampleBlock from "./InterfaceExampleBlock";
 //
 import InterfaceEAC1 from "./EAC1/InterfaceEAC1";

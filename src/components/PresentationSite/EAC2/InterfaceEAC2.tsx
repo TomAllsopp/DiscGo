@@ -1,5 +1,3 @@
-import React from "react";
-
 import EAC2ProfileSection from "./EAC2ProfileSection";
 import EAC2ListSection from "./EAC2ListSection";
 import EAC2RankingSection from "./EAC2RankingSection";
