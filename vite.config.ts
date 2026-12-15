@@ -8,5 +8,5 @@ export default defineConfig({
     apply: 'serve',
   },
   plugins: [react()],
-  base: 'https://github.com/TomAllsopp/DiscGo.git',
+  base: '/react-discgo/',
 })
