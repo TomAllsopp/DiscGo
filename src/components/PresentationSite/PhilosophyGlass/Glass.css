@@ -15,8 +15,7 @@
     aspect-ratio: 10.1/16;
     margin: auto;
     position: relative;
-    z-index: 1;
-    border-radius: 2px;
+    border-radius: 2px;                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                               
     
     overflow: hidden;  
     box-shadow: 0px 5px 2px rgba(0,0,0,0.4);
@@ -26,7 +25,8 @@
     content:"";
     position: absolute;
     inset: 0;
-    border: 3px solid rgba(255, 255, 255, 0.6);
+    border: 5px solid rgba(255, 255, 255, 0.724);
+    padding: 5px;
     border-radius: 2px;
     pointer-events: none;
 
@@ -35,11 +35,20 @@
 
 .glassGameUnit{
     width: 100%;
+    background-color: color-mix(in srgb, var(--rarity-colour) 50%, transparent);
+    border: 2px solid var(--rarity-colour);
     border-radius: 4px;
     scale: 1;
     display: flex;
     flex-direction: column;
     position:relative;
+
+    
+    
+        backdrop-filter: blur(2px);
+    -webkit-backdrop-filter: blur(5px);
+
+    box-shadow: 0px 5px 10px rgba(0, 0, 0, 0.5);
 }
 
 
@@ -47,11 +56,9 @@
     content:"";
     position: absolute;
     inset: 0;
-    border: 4px solid var(--rarity-color, solid);
     border-radius: inherit;
     pointer-events: none;
 
-    animation: flatGameUnitShimmer 3s ease-in-out infinite;
 }
 
 @keyframes glassBorderShimmer {
@@ -63,11 +70,16 @@
     }
 }
 
+.glassGameIconWrapper{
+    padding: 5%;
+}
+
 .glassGameIcon{
     width: 100%;
     height: 100%;
-    object-fit: cover;
-    display: block;
+    border: 2px solid var(--rarity-glasscolour);
+    aspect-ratio: 10/16;
+    border-radius: 10%;
 }
 
 @keyframes borderShimmer {
@@ -85,7 +97,7 @@
 
 @import url('https://fonts.googleapis.com/css2?family=BBH+Bogle&family=Holtwood+One+SC&display=swap');
 .glassFloatingMenu{
-    background-color: #baff9a;
+    background-color: #fbfff976;
     font-family: "BBH Bogle", sans-serif;
     margin-top: -125px;
     height: 50px;
@@ -101,28 +113,45 @@
     align-items: center;
     justify-content: space-evenly;
 
-    box-shadow: 0px 10px 4px rgba(0, 0, 0, 0.75);
+        backdrop-filter: blur(2px);
+    -webkit-backdrop-filter: blur(5px);
+
+    box-shadow: 0px 5px 10px rgba(0, 0, 0, 0.5);
     padding: 2%;
 }
 
 .glassFloatingButton{
-    background-color: rgb(206, 206, 206);
-            font-size: medium;
+    background-color: rgba(206, 206, 206, 0.25);
+            font-size: small;
     border-radius: 4px;
-    box-shadow: 0px 4px 2px rgba(0, 0, 0, 0.5);
+            backdrop-filter: blur(2px);
+    -webkit-backdrop-filter: blur(5px);
+
+    box-shadow: 0px 5px 10px rgba(0, 0, 0, 0.5);
 
     margin-right: 3px;
     margin-left: 3px;
 
     align-content: center;
     text-align: center;
+
+    position: relative;
+}
+
+.glassFloatingButton::after{
+    content: "";
+    position:absolute;
+    inset:0;
+
+    border: 2px solid white;
+    border-radius: inherit;
 }
 
 .glassLogButtonWrapper{
-    background: linear-gradient(to top right,#b5e8d8, #9a97d5);
+    background: linear-gradient(to top right,#40d5a6d6, #3a32d6d3);
 
 
-    color: rgba(255, 255, 255, 0.5);
+    color: #ffffff99;
     text-align: center;
     font-size: xx-large;
 
@@ -137,7 +166,10 @@
     aspect-ratio: 1/1;
     z-index: 10;
 
-    box-shadow: 0px 10px 4px rgba(0, 0, 0, 0.5);
+        backdrop-filter: blur(2px);
+    -webkit-backdrop-filter: blur(5px);
+
+    box-shadow: 0px 5px 10px rgba(0, 0, 0, 0.5);
 
 }
 
@@ -155,7 +187,16 @@
     content:"";
     position: absolute;
     inset: 0;
-    border: 5px solid rgba(83, 64, 213, 0.4);
+        padding: 5px;
+    border-radius: inherit;
+
+    background: radial-gradient(circle at top left, #dffff5b5, #f0f0ffb5);
+
+    -webkit-mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0);
+    -webkit-mask-composite: xor;
+    mask-composite: exclude;
+
+    pointer-events: none;
     border-radius: 100%;
     pointer-events: none;
 

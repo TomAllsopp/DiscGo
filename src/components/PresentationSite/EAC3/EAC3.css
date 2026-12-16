@@ -136,7 +136,7 @@
     z-index: 2;
     
     /* From https://css.glass */
-    background-color: rgba(45, 197, 205, 0.2);
+    background-color: rgba(172, 251, 255, 0.2);
 
     box-shadow: 0 4px 30px rgba(0, 0, 0, 0.1);
     backdrop-filter: blur(2px);
@@ -153,7 +153,7 @@
         padding: 5px;
     border-radius: inherit;
 
-    background: radial-gradient(circle at top left, rgb(0, 183, 31), rgb(218, 0, 0));
+    background: radial-gradient(circle at top left, rgb(78, 156, 91), rgb(176, 97, 97));
 
     -webkit-mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0);
     -webkit-mask-composite: xor;
@@ -180,24 +180,24 @@
 .eac3RankingContainer{
     margin-bottom: 0%;
     margin-top: 0%;
-    z-index: 1;
+    z-index: 5;
     scale: 1.2;
 }
 
 .eac3RankingGold{
     translate: 0 0;
-    z-index: 3;
+    z-index: 7;
 }
 
 .eac3RankingSilver{
     translate: 15% 0%;
     scale: 0.9;
-    z-index: 2;
+    z-index: 6;
 }
 .eac3RankingBronze{
     translate: -15% 0%;
     scale: .9; 
-    z-index: 1;
+    z-index: 5 ;
 }
 
 .eac3BackgroundContainer{

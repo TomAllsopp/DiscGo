@@ -1,7 +1,7 @@
-import SkeuomorphicFloatingMenu from "../PhilosophySkeuomorphic/SkeuomorphicFloatingMenu";
 import EAC3ProfileSection from "./EAC3ProfileSection";
 import EAC3ListSection from "./EAC3ListSection";
 import EAC3RankingSection from "./EAC3RankingSection";
+import GlassFloatingMenu from "../PhilosophyGlass/GlassFloatingMenu";
 
 function InterfaceEAC3() {
   return (
@@ -9,7 +9,7 @@ function InterfaceEAC3() {
       <div className="eac3Container d-flex flex-column">
         <EAC3ProfileSection />
         <EAC3RankingSection
-          goldRankColor="#E99D29"
+          goldRankColor="#eda02c"
           goldRankSRC="https://images.launchbox-app.com/6729485f-ae47-4915-8dd7-2b1584050d4b.jpg"
           silverRankColour="#A2DCED"
           silverRankSRC="https://images.launchbox-app.com//0227f584-b669-4e52-ab97-27faa4c917ca.jpg"
@@ -33,7 +33,7 @@ function InterfaceEAC3() {
         >
           Ranking
         </EAC3ListSection>
-        <SkeuomorphicFloatingMenu />
+        <GlassFloatingMenu />
       </div>
     </div>
   );
