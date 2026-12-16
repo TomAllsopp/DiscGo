@@ -87,7 +87,7 @@
 .flatGameUnit{
     width: 100%;
     border-radius: 4px;
-    scale: 1.0;
+    scale: 1.2;
     display: flex;
     flex-direction: column;
     position:relative;

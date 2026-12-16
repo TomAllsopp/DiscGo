@@ -181,7 +181,7 @@
     margin-bottom: 0%;
     margin-top: 0%;
     z-index: 5;
-    scale: 1.2;
+
 }
 
 .eac3RankingGold{
@@ -190,12 +190,10 @@
 }
 
 .eac3RankingSilver{
-    translate: 15% 0%;
     scale: 0.9;
     z-index: 6;
 }
 .eac3RankingBronze{
-    translate: -15% 0%;
     scale: .9; 
     z-index: 5 ;
 }

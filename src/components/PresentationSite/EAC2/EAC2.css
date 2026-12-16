@@ -144,7 +144,7 @@
     margin-bottom: 0%;
     margin-top: 0%;
     z-index: 1;
-    scale: 1.2;
+    scale: 1.0;
 }
 
 .eac2RankingGold{
@@ -153,12 +153,10 @@
 }
 
 .eac2RankingSilver{
-    translate: 15% 0%;
     scale: 0.9;
     z-index: 2;
 }
 .eac2RankingBronze{
-    translate: -15% 0%;
     scale: .9; 
     z-index: 1;
 }
