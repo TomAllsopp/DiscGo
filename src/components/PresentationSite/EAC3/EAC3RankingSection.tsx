@@ -1,5 +1,4 @@
 import RankedGlassGameIcon from "../PhilosophyGlass/RankedGlassGameIcon";
-import GameIconCartridge from "../PhilosophySkeuomorphic/GameIconCartridge";
 import "./EAC3.css";
 
 interface EAC3RankingSectionProps {
