@@ -13,7 +13,8 @@
 
 .flatProfileTextContainer{
     color: white;
-
+    background-color: rgba(1,1,1,.35);
+    border-radius: 8px;
     font-family: "BBH Bogle", sans-serif;
     text-align: center;
 

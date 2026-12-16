@@ -6,10 +6,12 @@ function EAC3ProfileSection() {
       <div className="row gap-1 align-items-stretch">
         <div className="col d-flex flex-column">
           {/*This is where the profile picture will be*/}
-          <img
-            src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ4-LM_vA1AuXyXoL6VtYip98M_QaZFRbHqeGu8-bWJlA&s=10"
-            className="eac3ProfilePicture w-100 h-100 p-0"
-          ></img>
+          <div className="eac3ImageWrapper w-100 h-100">
+            <img
+              src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ4-LM_vA1AuXyXoL6VtYip98M_QaZFRbHqeGu8-bWJlA&s=10"
+              className="eac3ProfilePicture w-100 h-100 p-0"
+            ></img>
+          </div>
         </div>
         <div className="col d-flex flex-column gap-3">
           {/*This is where the profile name and bio will be*/}

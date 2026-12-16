@@ -1,3 +1,4 @@
+import RankedGlassGameIcon from "../PhilosophyGlass/RankedGlassGameIcon";
 import GameIconCartridge from "../PhilosophySkeuomorphic/GameIconCartridge";
 import "./EAC3.css";
 
@@ -8,7 +9,6 @@ interface EAC3RankingSectionProps {
   goldRankSRC: string;
   silverRankSRC: string;
   bronzeRankSRC: string;
-  cartridgeDefault: string;
 }
 
 function EAC3RankingSection({
@@ -18,37 +18,29 @@ function EAC3RankingSection({
   silverRankSRC,
   bronzeRankSRC,
   bronzeRankColor,
-  cartridgeDefault,
 }: EAC3RankingSectionProps) {
   return (
     <div className="eac3Container p-0">
-      <div className="row eac3RankingContainer">
-        <div className="col eac3RankingSilver">
-          <GameIconCartridge
-            gameSRC={silverRankSRC}
-            gameDefault={cartridgeDefault}
-            gameRarity={silverRankColour}
-            cartridgeHeight={20}
-            cartridgeTiling={5}
-          />
-        </div>
-        <div className="col eac3RankingGold">
-          <GameIconCartridge
-            gameSRC={goldRankSRC}
-            gameDefault={cartridgeDefault}
-            gameRarity={goldRankColor}
-            cartridgeHeight={20}
-            cartridgeTiling={5}
-          />
-        </div>
-        <div className="col eac3RankingBronze">
-          <GameIconCartridge
-            gameSRC={bronzeRankSRC}
-            gameDefault={cartridgeDefault}
-            gameRarity={bronzeRankColor}
-            cartridgeHeight={20}
-            cartridgeTiling={5}
-          />
+      <div className="eac3BackgroundContainer">
+        <div className="row eac3RankingContainer">
+          <div className="col eac3RankingSilver">
+            <RankedGlassGameIcon
+              gameSRC={silverRankSRC}
+              gameRarity={silverRankColour}
+            />
+          </div>
+          <div className="col eac3RankingGold">
+            <RankedGlassGameIcon
+              gameSRC={goldRankSRC}
+              gameRarity={goldRankColor}
+            />
+          </div>
+          <div className="col eac3RankingBronze">
+            <RankedGlassGameIcon
+              gameSRC={bronzeRankSRC}
+              gameRarity={bronzeRankColor}
+            />
+          </div>
         </div>
       </div>
     </div>

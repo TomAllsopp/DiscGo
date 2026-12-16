@@ -1,3 +1,19 @@
+
+.eac3BackgroundImage{
+    z-index: 1;
+    position: relative;
+}
+
+.eac3BackgroundImage::after{
+    content:"";
+    position:absolute;
+    inset: 0;
+
+    background-image: url("https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSr-ZmExiYY9txIqhbBvq9ZNIiEMy53mtjLYq1k-q_rFg&s=10");
+    opacity: 0.12;
+
+}
+
 .eac3Container{
     display: flex;
     flex-direction: column;
@@ -12,12 +28,13 @@
 @import url('https://fonts.googleapis.com/css2?family=BBH+Bogle&family=Holtwood+One+SC&display=swap');
 
 .glassProfileTextContainer{
-    background-color: whitesmoke;
+    background-color: rgba(255, 255, 255, 0.2);
+    backdrop-filter: blur(2px);
+    color: rgb(255, 255, 255);
     border-radius: 8px;
-    box-shadow: 3px 10px 2px rgba(0,0,0,0.5);
+    box-shadow: 3px 10px 2px rgba(0,0,0,0.75);
 
     font-family: "BBH Bogle", sans-serif;
-    text-shadow: 0px 5px 2px rgba(0, 0, 0, 0.2);
     text-align: center;
 
     min-height:50px;
@@ -31,13 +48,15 @@
     padding: 8%;
 
     position: relative;
+
+    z-index: 2;
 }
 
 .glassProfileTextContainer::after{
     content:"";
     position: absolute;
     inset: 0;
-    border: 5px solid rgba(0, 0, 0, 0.5);
+    border: 5px solid rgb(194, 220, 232);
     border-radius: 8px;
     pointer-events: none;
 
@@ -54,10 +73,15 @@
 }
 
 .eac3ImageWrapper{
+    width:100%;
+    height: 100%;
+
+    padding: 3%;
+    background-color: rgba(255, 255, 255, 0.4);
+    
     position: relative;
     z-index: 1;
-    border-top-left-radius: 8px;
-    border-top-right-radius: 8px;
+    border-radius: 3px;
     overflow: hidden;  
     box-shadow: 0px 3px 1px rgba(0,0,0,0.4);
 }
@@ -66,12 +90,9 @@
     content:"";
     position: absolute;
     inset: 0;
-    border: 5px solid rgba(255, 255, 255, 0.4);
-    border-top-left-radius: 8px;
-    border-top-right-radius: 8px;
+    border: 3px solid rgba(255, 255, 255, 0.4);
+    border-radius: 3px;
     pointer-events: none;
-
-    animation: borderShimmer 4s ease-in-out infinite;
 }
 
 @keyframes borderShimmer {
@@ -89,6 +110,8 @@
     object-fit: cover;
     object-position: top center;
     display: block;
+    z-index: 2;
+    border-radius: 3px;
 }
 
 /*this section is for lists*/
@@ -96,21 +119,29 @@
 /*this section is for lists*/
 .eac3ListContainer{
     color: white;
-    background-color: #3caca9;
-    border-radius: 8px;
-    box-shadow: 3px 10px 2px rgba(0,0,0,0.5);
+    border-radius: 4px;
     padding: 0;
     margin:0;
-
+    
     font-family: "BBH Bogle", sans-serif;
     text-shadow: 0px 3px 2px rgba(0, 0, 0, 0.4);
-
+    
     height: 100%;
-
+    
     display: flex;
     flex-direction: column;
     align-items: center;
     position: relative;
+    
+    z-index: 2;
+    
+    /* From https://css.glass */
+    background-color: rgba(45, 197, 205, 0.2);
+
+    box-shadow: 0 4px 30px rgba(0, 0, 0, 0.1);
+    backdrop-filter: blur(2px);
+    -webkit-backdrop-filter: blur(5px);
+    border: 1px solid rgba(255, 255, 255, 0.3);
 }
 
 .eac3ListContainer::after{
@@ -147,24 +178,28 @@
 /*this section is for ranking*/
 
 .eac3RankingContainer{
-    margin-bottom: -5%;
-    margin-top: 3%;
+    margin-bottom: 0%;
+    margin-top: 0%;
     z-index: 1;
+    scale: 1.2;
 }
 
 .eac3RankingGold{
-    rotate: 0deg;
     translate: 0 0;
     z-index: 3;
 }
 
 .eac3RankingSilver{
-    rotate: -10deg;
-    translate: 15% 10%;
+    translate: 15% 0%;
+    scale: 0.9;
     z-index: 2;
 }
 .eac3RankingBronze{
-    rotate: 10deg;
-    translate: -15% 10%; 
+    translate: -15% 0%;
+    scale: .9; 
     z-index: 1;
+}
+
+.eac3BackgroundContainer{
+    background-color: rgba(0, 0, 0, 0.4);
 }
