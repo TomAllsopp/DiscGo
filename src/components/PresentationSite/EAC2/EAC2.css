@@ -214,3 +214,148 @@
 .ebc2SearchBoxText{
     opacity: 0.25;
 }
+
+.ebc2SearchBoxText{
+    opacity: 0.25;
+}
+
+.ebc2NewsTextBox{
+    color: #ffffff;
+    background-color: rgba(1,1,1,.35);
+    font-size: small;
+    border-radius: 2px;
+    text-align: center;
+    height: 90%;
+    z-index: 2;
+        border-radius: 8px;
+
+    font-family: "BBH Bogle", sans-serif;
+    text-align: center;
+
+    min-height:50px;
+
+
+    display: flex;
+    flex-direction: column;
+    justify-content: top;
+    flex-wrap: nowrap;
+
+    padding: 8%;
+
+    position: relative;
+}
+
+@keyframes textBorderShimmer {
+    0%, 100%{
+        opacity: 0.4;
+    }
+    50%{
+        opacity: 0.85;
+    }
+}
+
+.ebc2ImageWrapper{
+    height: 90%;
+    aspect-ratio: 10.1/16;
+    margin: auto;
+    position: relative;
+    z-index: 2;
+    border-radius: 2px;
+    
+    overflow: hidden;  
+}
+
+.ebc2ImageWrapper::after{
+    content:"";
+    position: absolute;
+    inset: 0;
+    border: 3px solid rgba(255, 255, 255, 0.6);
+    border-radius: 2px;
+    pointer-events: none;
+
+    animation: skeuomorphicBorderShimmer 4s ease-in-out infinite;
+}
+
+.ebc2NewsImage{
+    width: 100%;
+    height: 100%;
+    aspect-ratio: 10/16;
+    object-fit: cover;
+    border-radius: 4px;
+    position: relative;
+    border: 4px solid rgb(255, 255, 255)  
+}
+
+.ebc2NewsBoxText{
+    font-size: xx-large;
+    z-index: 2;
+}
+.ebc2NewsWrapper{
+    margin-bottom: 2%;
+    padding-left: 5%;
+    padding-right: 5%;
+}
+
+.ebc2NewsContainer{
+    background-color: #066d6a;
+    border-radius: 8px;
+    padding: 0;
+    margin:0;
+
+    font-family: "BBH Bogle", sans-serif;
+
+    height: 100%;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    position: relative;
+    color: white;
+}
+
+.ebc2NewsContainer::after{
+    content:"";
+    position: absolute;
+    inset: 0;
+    
+    padding: 5px;
+    border-radius: inherit;
+    background: radial-gradient(circle at left, rgb(0, 183, 31), rgb(218, 0, 0));
+
+    -webkit-mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0);
+    -webkit-mask-composite: xor;
+    mask-composite: exclude;
+
+    pointer-events: none;
+
+    animation: listTextBorderShimmer 4s ease-in-out infinite;
+}
+
+.ebc2RecentGamesContainer{
+    display: flex;
+    flex-direction: column;
+    flex-grow: 1;
+    
+    align-items: center;
+}
+.ebc2RecentGamesWrapper{
+    height: 125px;
+    aspect-ratio: 10.1/16;
+    position: relative;
+    z-index: 2;
+    border-radius: 2px;
+    margin-bottom: 20%;
+    
+    overflow: hidden;  
+}
+
+.ebc2RecentGamesWrapper::after{
+    content:"";
+    position: absolute;
+    inset: 0;
+    border: 3px solid rgba(255, 255, 255, 0.6);
+    border-radius: 2px;
+    pointer-events: none;
+
+    animation: skeuomorphicBorderShimmer 4s ease-in-out infinite;
+}

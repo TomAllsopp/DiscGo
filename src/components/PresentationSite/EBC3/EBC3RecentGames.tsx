@@ -5,7 +5,27 @@ interface EBC3RecentGamesProps {
 }
 
 function EBC3RecentGames({ recentGames }: EBC3RecentGamesProps) {
-  return <div>{recentGames}</div>;
+  return (
+    <div className="eac3Container">
+      <div className="ebc3RecentGamesContainer">
+        <div className="row w-100 h-100">
+          {recentGames.map((gameSRC, index) => {
+            return (
+              <div className="col w-100 h-100">
+                <div className="ebc3RecentGamesWrapper">
+                  <img
+                    key={index}
+                    className="ebc3NewsImage"
+                    src={gameSRC}
+                  ></img>
+                </div>
+              </div>
+            );
+          })}
+        </div>
+      </div>
+    </div>
+  );
 }
 
 export default EBC3RecentGames;

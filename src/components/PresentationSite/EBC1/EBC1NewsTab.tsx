@@ -33,7 +33,7 @@ function EBC1NewsTab({
           <div className="col-7">
             {/*This is where News text 1 will be*/}
             <div className="ebc1NewsTextBox">
-              <div>{newsText1}</div>
+              <div className="mb-2">{newsText1}</div>
               <div>{`-${newsPublisher1}`}</div>
             </div>
           </div>
