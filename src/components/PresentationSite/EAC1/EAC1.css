@@ -12,6 +12,7 @@
 @import url('https://fonts.googleapis.com/css2?family=BBH+Bogle&family=Holtwood+One+SC&display=swap');
 
 .skeuomorphProfileTextContainer{
+    color: #000;
     background-color: whitesmoke;
     border-radius: 8px;
     box-shadow: 3px 10px 2px rgba(0,0,0,0.5);
@@ -167,4 +168,207 @@
     rotate: 10deg;
     translate: -15% 10%; 
     z-index: 1;
+}
+
+/* THIS SECTION IS FOR EBC1 */
+/* THIS SECTION IS FOR EBC1 */
+/* THIS SECTION IS FOR EBC1 */
+
+.ebc1SearchBox{
+    color: rgb(0, 0, 0);
+    background-color: #3caca9;
+    box-shadow: 3px 10px 2px rgba(0,0,0,0.5);
+    font-size: xx-large;
+    border-radius: 30px;
+    margin-top: 20%;
+        margin-bottom: 5%;
+    padding: 2%;
+    
+
+    font-family: "BBH Bogle", sans-serif;
+
+    height: 100%;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    position: relative;
+}
+
+.ebc1SearchBox::after{
+    content:"";
+    position: absolute;
+    inset: 0;
+    border-radius: inherit;
+
+        padding: 5px;
+    border-radius: inherit;
+
+    background: radial-gradient(circle at top left, rgb(0, 183, 31), rgb(218, 0, 0));
+
+    -webkit-mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0);
+    -webkit-mask-composite: xor;
+    mask-composite: exclude;
+
+    pointer-events: none;
+
+    animation: listTextBorderShimmer 4s ease-in-out infinite;
+}
+
+.ebc1SearchBoxText{
+    opacity: 0.25;
+}
+
+.ebc1NewsTextBox{
+    color: #000;
+    background-color: whitesmoke;
+    font-size: small;
+    border-radius: 2px;
+    box-shadow: 0px 5px 2px rgba(0,0,0,0.3);
+    text-align: center;
+    height: 90%;
+    z-index: 2;
+
+    font-family: "BBH Bogle", sans-serif;
+    text-shadow: 0px 5px 2px rgba(0, 0, 0, 0.2);
+    text-align: center;
+
+    min-height:50px;
+
+
+    display: flex;
+    flex-direction: column;
+    justify-content: top;
+    flex-wrap: nowrap;
+
+    padding: 10%;
+
+    position: relative;
+}
+
+.ebc1NewsTextBox::after{
+    content:"";
+    position: absolute;
+    inset: 0;
+    border: 5px solid rgba(0, 0, 0, 0.5);
+    border-radius: inherit;
+    pointer-events: none;
+
+    animation: textBorderShimmer 4s ease-in-out infinite;
+}
+
+@keyframes textBorderShimmer {
+    0%, 100%{
+        opacity: 0.4;
+    }
+    50%{
+        opacity: 0.85;
+    }
+}
+
+.ebc1ImageWrapper{
+    height: 90%;
+    aspect-ratio: 10.1/16;
+    margin: auto;
+    position: relative;
+    z-index: 2;
+    border-radius: 2px;
+    
+    overflow: hidden;  
+    box-shadow: 0px 5px 4px rgba(0,0,0,0.3);
+}
+
+.ebc1ImageWrapper::after{
+    content:"";
+    position: absolute;
+    inset: 0;
+    border: 3px solid rgba(255, 255, 255, 0.6);
+    border-radius: 2px;
+    pointer-events: none;
+
+    animation: skeuomorphicBorderShimmer 4s ease-in-out infinite;
+}
+
+.ebc1NewsImage{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+    z-index: 2;
+}
+
+.ebc1NewsBoxText{
+    font-size: xx-large;
+    z-index: 2;
+}
+.ebc1NewsWrapper{
+    margin-bottom: 2%;
+    padding-left: 5%;
+    padding-right: 5%;
+}
+
+.ebc1NewsContainer{
+    color: white;
+    background-color:#3caca9;
+    border-radius: 8px;
+    box-shadow: 3px 10px 2px rgba(0,0,0,0.5);
+
+    font-family: "BBH Bogle", sans-serif;
+    text-shadow: 0px 3px 2px rgba(0, 0, 0, 0.4);
+
+    height: 100%;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    position: relative;
+}
+
+.ebc1NewsContainer::after{
+    content:"";
+    position: absolute;
+    inset: 0;
+
+    background-image: url("https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRbsCqNCCUMJ4Yf7SMh0d9u_TIWSfgD3d1rtJrRT3AkkffLemOguCEuf-ag&s=10");
+    opacity: 0.5;
+    z-index: 1;
+    padding: 5px;
+    border-radius: inherit;
+
+    border: 5px solid rgb(196, 130, 31);
+
+    -webkit-mask-composite: xor;
+    mask-composite: exclude;
+
+    pointer-events: none;
+}
+
+.ebc1RecentGamesContainer{
+    display: flex;
+    flex-direction: column;
+    flex-grow: 1;
+    
+    align-items: center;
+}
+.ebc1RecentGamesWrapper{
+    height: 125px;
+    aspect-ratio: 10.1/16;
+    position: relative;
+    z-index: 2;
+    border-radius: 2px;
+    margin-bottom: 20%;
+    
+    overflow: hidden;  
+    box-shadow: 0px 5px 4px rgba(0,0,0,0.3);
+}
+
+.ebc1RecentGamesWrapper::after{
+    content:"";
+    position: absolute;
+    inset: 0;
+    border: 3px solid rgba(255, 255, 255, 0.6);
+    border-radius: 2px;
+    pointer-events: none;
+
+    animation: skeuomorphicBorderShimmer 4s ease-in-out infinite;
 }

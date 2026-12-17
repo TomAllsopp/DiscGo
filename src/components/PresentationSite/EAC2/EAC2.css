@@ -160,3 +160,57 @@
     scale: .9; 
     z-index: 1;
 }
+
+/* THIS SECTION IS FOR EBC2 */
+/* THIS SECTION IS FOR EBC2 */
+/* THIS SECTION IS FOR EBC2 */
+
+.ebc2SearchBox{
+    background-color: #066d6a;
+    font-size: xx-large;
+    border-radius: 30px;
+    margin-top: 20%;
+    margin-bottom: 5%;
+    padding: 2%;
+
+    font-family: "BBH Bogle", sans-serif;
+
+    height: 100%;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    position: relative;
+    color: white;
+}
+
+.ebc2SearchBox::after{
+    content:"";
+    position: absolute;
+    inset: 0;
+    
+    padding: 5px;
+    border-radius: inherit;
+    background: radial-gradient(circle at top left, rgb(0, 183, 31), rgb(218, 0, 0));
+
+    -webkit-mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0);
+    -webkit-mask-composite: xor;
+    mask-composite: exclude;
+
+    pointer-events: none;
+
+    animation: listTextBorderShimmer 4s ease-in-out infinite;
+}
+
+@keyframes listTextBorderShimmer {
+    0%, 100%{
+        opacity: 0.4;
+    }
+    50%{
+        opacity: 0.85;
+    }
+}
+
+.ebc2SearchBoxText{
+    opacity: 0.25;
+}

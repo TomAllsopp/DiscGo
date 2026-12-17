@@ -201,3 +201,82 @@
 .eac3BackgroundContainer{
     background-color: rgba(0, 0, 0, 0.4);
 }
+
+/* THIS SECTION IS FOR EBC3 */
+/* THIS SECTION IS FOR EBC3 */
+/* THIS SECTION IS FOR EBC3 */
+
+.ebc3NewsBackground{
+    z-index: 1;
+    position: relative;
+}
+
+.ebc3NewsBackground::after{
+    content:"";
+    position:absolute;
+    inset: 0;
+
+    background-image: url("https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRbsCqNCCUMJ4Yf7SMh0d9u_TIWSfgD3d1rtJrRT3AkkffLemOguCEuf-ag&s=10");
+    opacity: 0.22;
+}
+
+.ebc3SearchBox{
+    color: rgb(255, 255, 255);
+    margin-top: 20%;
+        margin-bottom: 5%;
+    padding: 2%;
+    border-radius: 30px;
+    
+    
+    height: 100%;
+    
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    position: relative;
+    
+    z-index: 2;
+    
+    /* From https://css.glass */
+    background-color: rgba(172, 251, 255, 0.2);
+    
+    box-shadow: 0 4px 30px rgba(0, 0, 0, 0.1);
+    backdrop-filter: blur(2px);
+    -webkit-backdrop-filter: blur(5px);
+    border: 1px solid rgba(255, 255, 255, 0.3);
+}
+
+.ebc3SearchBox::after{
+    content:"";
+    position: absolute;
+    inset: 0;
+    border-radius: inherit;
+    
+    padding: 3px;
+    border-radius: inherit;
+    
+    background: radial-gradient(circle at top left, rgb(78, 156, 91), rgb(176, 97, 97));
+    
+    -webkit-mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0);
+    -webkit-mask-composite: xor;
+    mask-composite: exclude;
+    
+    pointer-events: none;
+    
+    animation: listTextBorderShimmer 4s ease-in-out infinite;
+}
+
+@keyframes listTextBorderShimmer {
+    0%, 100%{
+        opacity: 0.4;
+    }
+    50%{
+        opacity: 0.85;
+    }
+}
+
+.ebc3SearchBoxText{
+    opacity: 0.25;
+    font-family: "BBH Bogle", sans-serif;
+    font-size: xx-large;
+}
