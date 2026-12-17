@@ -5,7 +5,7 @@ interface EBC3RecentGamesProps {
 }
 
 function EBC3RecentGames({ recentGames }: EBC3RecentGamesProps) {
-  return <div>EBC3RecentGames</div>;
+  return <div>{recentGames}</div>;
 }
 
 export default EBC3RecentGames;

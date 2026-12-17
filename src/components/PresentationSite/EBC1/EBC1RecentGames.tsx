@@ -16,7 +16,7 @@ function EBC1RecentGames({ recentGames }: EBC1RecentGamesProps) {
                   <img
                     key={index}
                     className="ebc1NewsImage"
-                    src={recentGames[index]}
+                    src={gameSRC}
                   ></img>
                 </div>
               </div>
