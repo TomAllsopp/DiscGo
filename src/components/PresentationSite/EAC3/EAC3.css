@@ -289,6 +289,7 @@
     color: rgb(255, 255, 255);
     background-color: rgba(255, 255, 255, 0.2);
     backdrop-filter: blur(2px);
+    -webkit-backdrop-filter: blur(5px);
     font-size: small;
     border-radius: 2px;
  box-shadow: 0 4px 30px rgba(0, 0, 0, 0.4);
@@ -439,4 +440,315 @@
     pointer-events: none;
 
     animation: skeuomorphicBorderShimmer 4s ease-in-out infinite;
+}
+
+/* THIS IS FOR INTERFACE EXAMPLES 3 */
+/* THIS IS FOR INTERFACE EXAMPLES 3 */
+/* THIS IS FOR INTERFACE EXAMPLES 3 */
+
+.ecc3BlurredInterfaceWrapper{
+    position:relative;
+}
+
+.ecc3MidLayerBlur{
+    position:absolute;
+    inset: 0;
+    z-index: 100;
+
+    background-color: rgba(0, 0, 0, 0.5);
+    backdrop-filter: blur(10px);
+    pointer-events: none;
+}
+
+.ecc3PopUpBox{
+    position: absolute;
+    inset: 0;
+    margin-top: 20%;
+    z-index: 101;
+
+    width: 100%;
+
+    display: flex;
+    flex-direction: column;
+}
+
+.ecc3LogContainer{
+    z-index: 101;
+            background-color: rgba(172, 251, 255, 0.2);
+
+    box-shadow: 0 4px 30px rgba(0, 0, 0, 0.1);
+    backdrop-filter: blur(2px);
+    -webkit-backdrop-filter: blur(5px);
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    font-size: xx-large;
+    border-radius: 30px;
+    margin-top: 20%;
+    margin-bottom: 5%;
+    padding: 2%;
+    
+
+    font-family: "BBH Bogle", sans-serif;
+    
+    height: 100%;
+    
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    position: relative;
+}
+
+.ecc3LogContainer::after{
+    content:"";
+    position: absolute;
+    inset: 0;
+    border-radius: inherit;
+    
+    padding: 5px;
+    border-radius: inherit;
+    
+    background: radial-gradient(circle at top left, rgb(0, 183, 31), rgb(218, 0, 0));
+    
+    -webkit-mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0);
+    -webkit-mask-composite: xor;
+    mask-composite: exclude;
+    
+    pointer-events: none;
+    
+    animation: listTextBorderShimmer 4s ease-in-out infinite;
+}
+
+.ecc3LargeLogSubmitButton{
+    background: linear-gradient(to top right,#40d5a6d6, #3a32d6d3);
+
+
+    color: #ffffff99;
+    text-align: center;
+    font-size: 200%;
+
+    position: relative;
+
+    border-radius: 100%;
+        margin-top: -44%;
+    
+
+    align-content: center;
+
+    height: 150px;
+    aspect-ratio: 1/1;
+    z-index: 10;
+
+        translate: 0% 50%;
+        backdrop-filter: blur(2px);
+    -webkit-backdrop-filter: blur(5px);
+
+    box-shadow: 0px 5px 10px rgba(0, 0, 0, 0.5);
+
+}
+
+.ecc3LargeLogSubmitButton::after{
+    content:"";
+    position: absolute;
+    inset: 0;
+        padding: 5px;
+    border-radius: inherit;
+
+    background: radial-gradient(circle at top left, #dffff5b5, #f0f0ffb5);
+
+    -webkit-mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0);
+    -webkit-mask-composite: xor;
+    mask-composite: exclude;
+
+    pointer-events: none;
+    border-radius: 100%;
+    pointer-events: none;
+
+    animation: borderShimmer 3s ease-in-out infinite;
+}
+
+.ecc3ReviewContainer{
+    background-color: rgba(172, 251, 255, 0.2);
+
+    box-shadow: 0 4px 30px rgba(0, 0, 0, 0.1);
+    backdrop-filter: blur(2px);
+    -webkit-backdrop-filter: blur(5px);
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    
+    margin: 5%;
+    margin-bottom: 0;
+    border-radius: 8px;
+    
+    height: 150px;
+    
+    font-size: medium;
+    
+    position: relative;    
+    padding: 10% 5%;
+}
+
+
+.ecc3ReviewContainer::after{
+    content:"";
+    position:absolute;
+    inset: 0;
+    
+    
+    border-radius: inherit;
+    border: 5px solid rgba(0, 0, 0, 0.4);
+}
+
+.ecc3ReviewText{
+
+    opacity: .7;
+}
+
+.ecc3LogText{
+    color: white;
+    text-shadow:0px 5px 4px rgba(0, 0, 0, 0.3);
+}
+
+.ecc3GameEntryContainer{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: 10%;
+    margin-bottom: 0%;
+}
+.ecc3GameEntryIconWrapper{
+    width: 125px;
+}
+
+.ecc3NewsEntryButton{
+    position: relative;
+
+    height: 100px;
+    margin-right: 5%;
+    border-radius: 4px;
+    aspect-ratio: 3/4;
+        color: rgb(255, 255, 255);
+        background-color: rgba(172, 251, 255, 0.2);
+
+    box-shadow: 0 4px 30px rgba(0, 0, 0, 0.1);
+    backdrop-filter: blur(2px);
+    -webkit-backdrop-filter: blur(5px);
+    border: 1px solid rgba(255, 255, 255, 0.3);
+}
+
+.ecc3NewsEntryButton::after{
+        content:"";
+    position: absolute;
+    inset: 0;
+    
+    background-image: var(--newsIcon);
+        background-size:60%;
+    background-repeat: no-repeat;
+    background-position: center;
+
+    opacity: .3;
+
+    border: 5px solid black;
+    
+}
+.ecc3ListEntryButton{
+    position: relative;
+
+        height: 100px;
+        margin-left: 5%;
+        border-radius: 4px;
+    aspect-ratio: 3/4;
+        color: rgb(255, 255, 255);
+        background-color: rgba(172, 251, 255, 0.2);
+
+    box-shadow: 0 4px 30px rgba(0, 0, 0, 0.1);
+    backdrop-filter: blur(2px);
+    -webkit-backdrop-filter: blur(5px);
+    border: 1px solid rgba(255, 255, 255, 0.3);
+}
+
+.ecc3ListEntryButton::after{
+    content:"";
+    position: absolute;
+    inset: 0;
+    
+    background-image: var(--listIcon);
+        background-size:60%;
+    background-repeat: no-repeat;
+    background-position: center;
+
+    opacity: .3;
+
+    border: 5px solid black;
+}
+
+
+.ecc3ScoreBar{
+    display: flex;
+    flex-direction: column;
+    
+    width: 90%;
+    height: 7.5%;
+    align-items: center; 
+
+    border-radius: 30px;
+
+    position: relative;
+    color: white;
+
+    
+        background-color: rgba(172, 251, 255, 0.2);
+
+    box-shadow: 0 4px 30px rgba(0, 0, 0, 0.1);
+    backdrop-filter: blur(2px);
+    -webkit-backdrop-filter: blur(5px);
+    border: 1px solid rgba(255, 255, 255, 0.3);
+}
+
+.ecc3ScoreBar::after{
+        content:"";
+    position:absolute;
+    inset: 0;
+
+    border-radius: inherit;
+    border: 5px solid rgba(0, 0, 0, 0.1);
+}
+
+.ecc3ScoreCircle{
+    background-color: rgba(255, 217, 0, 0.888);
+
+    box-shadow: 0 4px 30px rgba(0, 0, 0, 0.1);
+    backdrop-filter: blur(2px);
+    -webkit-backdrop-filter: blur(5px);
+    border: 1px solid rgba(255, 255, 255, 0.3);
+
+    position: relative;
+    aspect-ratio: 1/1;
+    
+    width: 50px;
+    height: 50px;
+
+    border-radius: 100%;
+
+    align-content: center;
+    justify-content: center;
+    text-align: center;
+
+    z-index: 5;
+    translate: 190% -13%;
+
+        box-shadow: 0px 5px 4px rgba(0, 0, 0, 0.3);
+}
+
+.ecc3ScoreCircle::after{
+        content:"";
+    position:absolute;
+    inset: 0;
+
+    border: 5px solid rgb(238, 219, 174);
+
+    border-radius: inherit;
+
+    animation: borderShimmer 3s  ease-in-out infinite;
+}
+
+.ecc3ScoreCircleText{
+    opacity: 1;
 }

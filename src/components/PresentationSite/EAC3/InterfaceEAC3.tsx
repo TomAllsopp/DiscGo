@@ -3,7 +3,11 @@ import EAC3ListSection from "./EAC3ListSection";
 import EAC3RankingSection from "./EAC3RankingSection";
 import GlassFloatingMenu from "../PhilosophyGlass/GlassFloatingMenu";
 
-function InterfaceEAC3() {
+interface EAC3Props {
+  showLog?: boolean;
+}
+
+function InterfaceEAC3({ showLog = true }: EAC3Props) {
   return (
     <div className="eac3BackgroundImage">
       <div className="eac3Container d-flex flex-column">
@@ -33,7 +37,7 @@ function InterfaceEAC3() {
         >
           Ranking
         </EAC3ListSection>
-        <GlassFloatingMenu />
+        {showLog && <GlassFloatingMenu />}
       </div>
     </div>
   );

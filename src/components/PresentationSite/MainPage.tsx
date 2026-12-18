@@ -83,7 +83,7 @@ function MainPage() {
           </InterfaceExampleBlock>
         </div>
       </div>
-      <div className="row mt-5 md-4">
+      <div className="row mt-5 mb-4">
         <MainPageSectionBlocks bIsHeading={true}>
           {" "}
           Interface Example C
@@ -107,6 +107,10 @@ function MainPage() {
           </InterfaceExampleBlock>
         </div>
       </div>
+      {/*Lazy spacer for the end of the site*/}
+      <div className="row mb-5" />
+      <div className="row mb-5" />
+      <div className="row mb-5" />
     </div>
   );
 }

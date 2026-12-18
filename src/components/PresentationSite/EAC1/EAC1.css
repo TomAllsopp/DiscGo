@@ -372,3 +372,297 @@
 
     animation: skeuomorphicBorderShimmer 4s ease-in-out infinite;
 }
+
+/* THIS IS FOR INTERFACE EXAMPLES 3 */
+/* THIS IS FOR INTERFACE EXAMPLES 3 */
+/* THIS IS FOR INTERFACE EXAMPLES 3 */
+
+.ecc1BlurredInterfaceWrapper{
+    position:relative;
+}
+
+.ecc1MidLayerBlur{
+    position:absolute;
+    inset: 0;
+    z-index: 100;
+
+    background-color: rgba(0, 0, 0, 0.5);
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(5px);
+    pointer-events: none;
+}
+
+.ecc1PopUpBox{
+    position: absolute;
+    inset: 0;
+    margin-top: 20%;
+    z-index: 101;
+
+    width: 100%;
+
+    display: flex;
+    flex-direction: column;
+}
+
+.ecc1LogContainer{
+    z-index: 101;
+    
+    color: rgb(0, 0, 0);
+    background-color: #3caca9;
+    box-shadow: 3px 10px 2px rgba(0,0,0,0.5);
+    font-size: xx-large;
+    border-radius: 30px;
+    margin-top: 20%;
+    margin-bottom: 5%;
+    padding: 2%;
+    
+
+    font-family: "BBH Bogle", sans-serif;
+    
+    height: 100%;
+    
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    position: relative;
+}
+
+.ecc1LogContainer::after{
+    content:"";
+    position: absolute;
+    inset: 0;
+    border-radius: inherit;
+    
+    padding: 5px;
+    border-radius: inherit;
+    
+    background: radial-gradient(circle at top left, rgb(0, 183, 31), rgb(218, 0, 0));
+    
+    -webkit-mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0);
+    -webkit-mask-composite: xor;
+    mask-composite: exclude;
+    
+    pointer-events: none;
+    
+    animation: listTextBorderShimmer 4s ease-in-out infinite;
+}
+
+.ecc1LargeLogSubmitButton{
+    background: linear-gradient(to top right,#ffffff, #a37bff);
+    
+    
+    color: rgba(255, 255, 255, 0.5);
+    text-align: center;
+    font-size: xx-large;
+    
+    position: relative;
+    
+    border-radius: 100%;
+    margin-top: -44%;
+    
+    
+    align-content: center;
+    
+    height: 150px;
+    aspect-ratio: 1/1;
+    z-index: 10;
+    
+    box-shadow: 0px 10px 4px rgba(0, 0, 0, 0.5);
+    
+    translate: 0% 50%;
+    
+}
+
+
+
+.ecc1LargeLogSubmitButton::after{
+    content:"";
+    position: absolute;
+    inset: 0;
+    
+    background-image: url("https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/Compact_Disc.png/960px-Compact_Disc.png");
+    background-size: contain;
+    background-position: center;
+    background-repeat: no-repeat;
+    opacity: 25%;
+    
+    border: 3px solid rgba(255, 255, 255, 1);
+    border-radius: inherit;
+    pointer-events: none;
+}
+
+.ecc1ReviewContainer{
+    background-color: rgb(244, 237, 227);
+    color: rgb(255, 255, 255);
+    
+    margin: 5%;
+    margin-bottom: 0;
+    border-radius: 8px;
+    
+    height: 150px;
+    
+    font-size: medium;
+    
+    position: relative;
+    background-image: linear-gradient(#ff00006e 1px, transparent 1px),
+    linear-gradient(rgba(211, 200, 153, 0.2), rgba(211, 200, 153, 0.2)),
+    url("https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTYR_ksK3buGPFgLbvySRM73PowXqFzyOmowwWqvIDap1JjUfs_nio3Bniu&s=10");
+    background-size: 100% 1.5rem;
+    line-height: 1.5rem;
+    
+    padding: 9.8% 5%;
+}
+
+
+.ecc1ReviewContainer::after{
+    content:"";
+    position:absolute;
+    inset: 0;
+    
+    
+    border-radius: inherit;
+    border: 5px solid rgba(0, 0, 0, 0.4);
+}
+
+.ecc1ReviewText{
+    color: #000;
+    opacity: .7;
+    font-family:'Times New Roman', Times, serif;
+}
+
+.ecc1LogText{
+    color: white;
+    text-shadow:0px 5px 4px rgba(0, 0, 0, 0.3);
+}
+
+.ecc1GameEntryContainer{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: 10%;
+    margin-bottom: 5%;
+}
+.ecc1GameEntryIconWrapper{
+    width: 125px;
+}
+
+.ecc1NewsEntryButton{
+    position: relative;
+
+    height: 100px;
+    margin-right: 7.5%;
+    border-radius: 4px;
+    aspect-ratio: 3/4;
+    background-color: white;
+        box-shadow: 0px 5px 4px rgba(0, 0, 0, 0.4);
+}
+
+.ecc1NewsEntryButton::after{
+        content:"";
+    position: absolute;
+    inset: 0;
+    
+    background-image: var(--newsIcon);
+        background-size:60%;
+    background-repeat: no-repeat;
+    background-position: center;
+
+    opacity: .3;
+
+    border: 5px solid black;
+    
+}
+.ecc1ListEntryButton{
+    position: relative;
+
+        height: 100px;
+        margin-left: 7.5%;
+        border-radius: 4px;
+    aspect-ratio: 3/4;
+    background-color: white;
+    box-shadow: 0px 5px 4px rgba(0, 0, 0, 0.4);
+}
+
+.ecc1ListEntryButton::after{
+    content:"";
+    position: absolute;
+    inset: 0;
+    
+    background-image: var(--listIcon);
+        background-size:60%;
+    background-repeat: no-repeat;
+    background-position: center;
+
+    opacity: .3;
+
+    border: 5px solid black;
+}
+
+
+.ecc1ScoreBar{
+    display: flex;
+    flex-direction: column;
+    
+    width: 90%;
+    height: 7.5%;
+    align-items: center; 
+
+    border-radius: 30px;
+
+    position: relative;
+
+    
+    background-color: rgb(197, 195, 195);
+
+    box-shadow: 0px 5px 4px rgba(0, 0, 0, 0.3);
+}
+
+.ecc1ScoreBar::after{
+        content:"";
+    position:absolute;
+    inset: 0;
+
+    border-radius: inherit;
+    border: 5px solid rgba(0, 0, 0, 0.1);
+}
+
+.ecc1ScoreCircle{
+    background-color: gold;
+
+    position: relative;
+    aspect-ratio: 1/1;
+    
+    width: 50px;
+    height: 50px;
+
+    border-radius: 100%;
+
+    align-content: center;
+    justify-content: center;
+    text-align: center;
+
+    z-index: 5;
+    translate: 190% -13%;
+
+        box-shadow: 0px 5px 4px rgba(0, 0, 0, 0.3);
+}
+
+.ecc1ScoreCircle::after{
+        content:"";
+    position:absolute;
+    inset: 0;
+
+    border: 5px solid rgb(238, 219, 174);
+
+    border-radius: inherit;
+
+    animation: borderShimmer 3s  ease-in-out infinite;
+}
+
+.ecc1ScoreCircleText{
+    opacity: .3;
+}
+
+.ecc1ScoreCircleText::after{
+    
+}

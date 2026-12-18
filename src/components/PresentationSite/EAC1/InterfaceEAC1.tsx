@@ -3,7 +3,11 @@ import EAC1ProfileSection from "./EAC1ProfileSection";
 import EAC1RankingSection from "./EAC1RankingSection";
 import SkeuomorphicFloatingMenu from "../PhilosophySkeuomorphic/SkeuomorphicFloatingMenu";
 
-function InterfaceEAC1() {
+interface EAC1Props {
+  showLog: boolean;
+}
+
+function InterfaceEAC1({ showLog = true }: EAC1Props) {
   return (
     <div className="eac1Container d-flex flex-column">
       <EAC1ProfileSection />
@@ -33,7 +37,7 @@ function InterfaceEAC1() {
       >
         Ranking
       </EAC1ListSection>
-      <SkeuomorphicFloatingMenu />
+      {showLog && <SkeuomorphicFloatingMenu />}
     </div>
   );
 }

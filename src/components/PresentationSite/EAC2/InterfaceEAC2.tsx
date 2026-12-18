@@ -3,7 +3,11 @@ import EAC2ListSection from "./EAC2ListSection";
 import EAC2RankingSection from "./EAC2RankingSection";
 import FlatFloatingMenu from "../PhilosophyFlat/FlatFloatingMenu";
 
-function InterfaceEAC2() {
+interface EAC2Props {
+  showLog: boolean;
+}
+
+function InterfaceEAC2({ showLog = true }: EAC2Props) {
   return (
     <div className="eac2Container d-flex flex-column">
       <EAC2ProfileSection />
@@ -32,7 +36,7 @@ function InterfaceEAC2() {
       >
         Ranking
       </EAC2ListSection>
-      <FlatFloatingMenu />
+      {showLog && <FlatFloatingMenu />}
     </div>
   );
 }
