@@ -6,7 +6,7 @@ function InterfaceECC2() {
   let gameToLogSRC =
     "https://images.launchbox-app.com//cbc4468b-8f2f-4ff5-b094-c5f797bf39cb.jpg";
   let customGameName = "Doom";
-  let customGameScore = ".  .  .";
+  let customGameScore = "";
   let customGameReview =
     "This is placeholder text used to fill out the contents of a container.";
   let customGameColour = "#cf3131";
