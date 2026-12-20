@@ -20,7 +20,7 @@ function EBC1NewsTab({
   return (
     <div className="eac1Container">
       <div className="ebc1NewsContainer">
-        <div className="row mt-2">
+        <div className="row">
           <div className="ebc1NewsBoxText">News</div>
         </div>
         <div className="row ebc1NewsWrapper">
@@ -49,7 +49,7 @@ function EBC1NewsTab({
           <div className="col-7">
             {/*This is where News text 2 will be*/}
             <div className="ebc1NewsTextBox">
-              <div>{newsText2}</div>
+              <div className="mb-2">{newsText2}</div>
               <div>{`-${newsPublisher2}`}</div>
             </div>
           </div>

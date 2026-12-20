@@ -21,11 +21,13 @@ function InterfaceExampleBlock({
         </div>
       </div>
       <div className="row">
-        <div className="col w-100">
-          <MainPageSectionBlocks bIsHeading={false}>
-            {" "}
-            {children}
-          </MainPageSectionBlocks>
+        <div className="col">
+          <div className="centerMainPageSection">
+            <MainPageSectionBlocks bIsHeading={false}>
+              {" "}
+              {children}
+            </MainPageSectionBlocks>
+          </div>
         </div>
       </div>
     </div>

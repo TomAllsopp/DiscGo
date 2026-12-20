@@ -21,17 +21,28 @@ function MainPage() {
       <div className="row">
         <MainPageSectionBlocks bIsHeading={true}>
           {" "}
-          UI & UX Project: Paired Artefact Presentation Website
+          UI & UX Project: Design Demonstration Website
         </MainPageSectionBlocks>
       </div>
       <div className="row">
         <MainPageDescriptionBlock buttonLink={questionnaireLink}>
-          {" "}
-          Welcome to a website created for a Masters Degree, to showcase
-          different User Interface Design Philosophise. Paired with this website
-          is a survey of which various questions will be asked ab out your
-          interpretations and opinions of the following interface examples.
-          Thank you for taking the time to engage with study!{" "}
+          Welcome to a study focused around, how the application of different
+          User Interface Design Philosophies can effect the User Experience.
+          This website is paired with a questionnaire that will require you to
+          go back and forth between the resources.
+          <br />
+          <br />
+          The questionnaire for this website is expected to take around 35
+          minutes and should speed up as question format should become familiar
+          throughout the form.
+          <br />
+          <br />
+          This demonstration website will function better on wide-screen devices
+          (Tablets, PCs and Laptops)due to the comparitive nature of the
+          questionnaire.
+          <br />
+          <br />
+          Thank you for your time!
         </MainPageDescriptionBlock>
       </div>
       <div className="row mt-5 mb-4">

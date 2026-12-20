@@ -181,7 +181,6 @@
     font-size: xx-large;
     border-radius: 30px;
     margin-top: 20%;
-        margin-bottom: 5%;
     padding: 2%;
     
 
@@ -220,17 +219,16 @@
 }
 
 .ebc1NewsTextBox{
-    color: #000;
-    background-color: whitesmoke;
-    font-size: small;
-    border-radius: 2px;
-    box-shadow: 0px 5px 2px rgba(0,0,0,0.3);
+    background-color:#ffffff;
+    opacity: .8;
+    border-radius: 4px;
     text-align: center;
-    height: 90%;
+    height: 100%;
     z-index: 2;
+    font-size: smaller;
 
     font-family: "BBH Bogle", sans-serif;
-    text-shadow: 0px 5px 2px rgba(0, 0, 0, 0.2);
+    text-shadow: 0px 2px 1px rgba(0, 0, 0, 0.2);
     text-align: center;
 
     min-height:50px;
@@ -244,17 +242,18 @@
     padding: 10%;
 
     position: relative;
+    
 }
 
 .ebc1NewsTextBox::after{
-    content:"";
+    content: "";
     position: absolute;
     inset: 0;
-    border: 5px solid rgba(0, 0, 0, 0.5);
-    border-radius: inherit;
-    pointer-events: none;
 
-    animation: textBorderShimmer 4s ease-in-out infinite;
+            padding: 5px;
+    border-radius: inherit;
+    border: 5px solid rgba(192, 192, 192, 0.427);
+
 }
 
 @keyframes textBorderShimmer {
@@ -267,7 +266,7 @@
 }
 
 .ebc1ImageWrapper{
-    height: 90%;
+    height: 100%;
     aspect-ratio: 10.1/16;
     margin: auto;
     position: relative;
@@ -283,7 +282,7 @@
     position: absolute;
     inset: 0;
     border: 3px solid rgba(255, 255, 255, 0.6);
-    border-radius: 2px;
+    border-radius: inherit;
     pointer-events: none;
 
     animation: skeuomorphicBorderShimmer 4s ease-in-out infinite;
@@ -298,13 +297,34 @@
 }
 
 .ebc1NewsBoxText{
+    margin-top: 5%;
     font-size: xx-large;
     z-index: 2;
 }
 .ebc1NewsWrapper{
-    margin-bottom: 2%;
-    padding-left: 5%;
-    padding-right: 5%;
+    color: #000;
+    font-size: small;
+    box-shadow: 0px 5px 2px rgba(0,0,0,0.3);
+    
+    position: relative;
+
+    border-radius: 5px;
+    margin: 1% 4%;
+    padding:5% 2%;
+}
+
+.ebc1NewsWrapper::after{
+    content:"";
+    position:absolute;
+    inset:0;
+
+    background-image:    linear-gradient(rgba(255, 255, 255, 0.7), rgba(255, 255, 255, 0.7)),
+    url("https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRbsCqNCCUMJ4Yf7SMh0d9u_TIWSfgD3d1rtJrRT3AkkffLemOguCEuf-ag&s=10");
+    border-radius: inherit;
+
+    border: 5px solid silver;
+
+    
 }
 
 .ebc1NewsContainer{
@@ -314,9 +334,11 @@
     box-shadow: 3px 10px 2px rgba(0,0,0,0.5);
 
     font-family: "BBH Bogle", sans-serif;
-    text-shadow: 0px 3px 2px rgba(0, 0, 0, 0.4);
+    text-shadow: 0px 3px 1px rgba(0, 0, 0, 0.4);
 
     height: 100%;
+
+    padding-bottom: 3%;
 
     display: flex;
     flex-direction: column;
@@ -328,20 +350,22 @@
     content:"";
     position: absolute;
     inset: 0;
-
-    background-image: url("https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRbsCqNCCUMJ4Yf7SMh0d9u_TIWSfgD3d1rtJrRT3AkkffLemOguCEuf-ag&s=10");
-    opacity: 0.5;
-    z-index: 1;
-    padding: 5px;
     border-radius: inherit;
 
-    border: 5px solid rgb(196, 130, 31);
+        padding: 5px;
+    border-radius: inherit;
 
+    background: radial-gradient(circle at top left, rgb(0, 183, 31), rgb(218, 0, 0));
+
+    -webkit-mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0);
     -webkit-mask-composite: xor;
     mask-composite: exclude;
 
     pointer-events: none;
+
+    animation: listTextBorderShimmer 4s ease-in-out infinite;
 }
+
 
 .ebc1RecentGamesContainer{
     display: flex;
@@ -499,13 +523,13 @@
     margin-bottom: 0;
     border-radius: 8px;
     
-    height: 150px;
+    height: 140px;
     
     font-size: medium;
     
     position: relative;
-    background-image: linear-gradient(#ff00006e 1px, transparent 1px),
-    linear-gradient(rgba(211, 200, 153, 0.2), rgba(211, 200, 153, 0.2)),
+    background-image: linear-gradient(#ff000031 1px, transparent 1px),
+    linear-gradient(rgba(255, 255, 255, 0.1), rgba(255, 255, 255, 0.1)),
     url("https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTYR_ksK3buGPFgLbvySRM73PowXqFzyOmowwWqvIDap1JjUfs_nio3Bniu&s=10");
     background-size: 100% 1.5rem;
     line-height: 1.5rem;
@@ -526,8 +550,7 @@
 
 .ecc1ReviewText{
     color: #000;
-    opacity: .7;
-    font-family:'Times New Roman', Times, serif;
+    opacity: .5;
 }
 
 .ecc1LogText{

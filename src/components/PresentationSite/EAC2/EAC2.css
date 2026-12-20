@@ -170,7 +170,6 @@
     font-size: xx-large;
     border-radius: 30px;
     margin-top: 20%;
-    margin-bottom: 5%;
     padding: 2%;
 
     font-family: "BBH Bogle", sans-serif;
@@ -220,12 +219,12 @@
 }
 
 .ebc2NewsTextBox{
-    color: #ffffff;
+    color: #000000;
     background-color: rgba(1,1,1,.35);
-    font-size: small;
+    font-size: smaller;
     border-radius: 2px;
     text-align: center;
-    height: 90%;
+    height: 100%;
     z-index: 2;
         border-radius: 8px;
 
@@ -240,9 +239,19 @@
     justify-content: top;
     flex-wrap: nowrap;
 
-    padding: 8%;
+      padding: 10%;
 
     position: relative;
+}
+
+.ebc2NewsTextBox::after{
+    content: "";
+    position: absolute;
+    inset: 0;
+
+            padding: 5px;
+    border-radius: inherit;
+
 }
 
 @keyframes textBorderShimmer {
@@ -255,7 +264,7 @@
 }
 
 .ebc2ImageWrapper{
-    height: 90%;
+    height: 100%;
     aspect-ratio: 10.1/16;
     margin: auto;
     position: relative;
@@ -270,7 +279,7 @@
     position: absolute;
     inset: 0;
     border: 3px solid rgba(255, 255, 255, 0.6);
-    border-radius: 2px;
+    border-radius: inherit;
     pointer-events: none;
 
     animation: skeuomorphicBorderShimmer 4s ease-in-out infinite;
@@ -291,9 +300,31 @@
     z-index: 2;
 }
 .ebc2NewsWrapper{
-    margin-bottom: 2%;
-    padding-left: 5%;
-    padding-right: 5%;
+    border-radius: 5px;
+    margin: 1% 4%;
+    padding:5% 2%;    position:relative;
+    background-color: #34e3dd;
+}
+
+.ebc2NewsWrapper::after{
+        content:"";
+    position:absolute;
+    inset:0;
+
+    padding:5px;
+    background-color: #000;
+
+    border-radius: inherit;
+
+        background: radial-gradient(circle at bottom right, rgb(0, 183, 31), rgb(218, 0, 0));
+
+    -webkit-mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0);
+    -webkit-mask-composite: xor;
+    mask-composite: exclude;
+
+    pointer-events: none;
+
+        animation: skeuomorphicBorderShimmer 4s ease-in-out infinite;
 }
 
 .ebc2NewsContainer{
@@ -303,8 +334,10 @@
     margin:0;
 
     font-family: "BBH Bogle", sans-serif;
+    font-size: smaller;
 
     height: 100%;
+    padding-bottom: 3%;
 
     display: flex;
     flex-direction: column;
@@ -454,7 +487,7 @@
     z-index: 10;
     
     
-    translate: 0% 50%;
+    translate: 0% 47.5%;
 
 
 
@@ -512,18 +545,19 @@ background-color: rgba(1,1,1,.35);
 }
 
 .ecc2ReviewText{
-    opacity: 1;
+    opacity: .8;
+    color: #000;
 }
 
 .ecc2LogText{
-    color: white;
+    color: rgb(255, 255, 255);
 }
 
 .ecc2GameEntryContainer{
     display: flex;
     align-items: center;
     justify-content: center;
-    margin-top: 10%;
+    margin-top: 5%;
     margin-bottom: 0%;
 }
 .ecc2GameEntryIconWrapper{

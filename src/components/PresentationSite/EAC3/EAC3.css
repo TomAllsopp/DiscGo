@@ -223,7 +223,6 @@
 .ebc3SearchBox{
     color: rgb(255, 255, 255);
     margin-top: 20%;
-        margin-bottom: 5%;
     padding: 2%;
     border-radius: 30px;
     
@@ -286,15 +285,15 @@
 }
 
 .ebc3NewsTextBox{
-    color: rgb(255, 255, 255);
+    color: rgba(0, 0, 0, 0.637);
     background-color: rgba(255, 255, 255, 0.2);
     backdrop-filter: blur(2px);
     -webkit-backdrop-filter: blur(5px);
-    font-size: small;
+    font-size: smaller;
     border-radius: 2px;
- box-shadow: 0 4px 30px rgba(0, 0, 0, 0.4);
+    box-shadow: 0 4px 30px rgba(0, 0, 0, 0.4);
     text-align: center;
-    height: 90%;
+    height: 100%;
     z-index: 2;
 
     font-family: "BBH Bogle", sans-serif;
@@ -325,7 +324,7 @@
 }
 
 .ebc3ImageWrapper{
-    height: 90%;
+    height: 100%;
     aspect-ratio: 10.1/16;
     margin: auto;
     position: relative;
@@ -360,16 +359,36 @@
     z-index: 2;
 }
 .ebc3NewsWrapper{
-    margin-bottom: 2%;
-    padding-left: 5%;
-    padding-right: 5%;
+    margin: 1% 4%;
+    padding:5% 2%;
+    position: relative;
+
+    color: rgb(255, 255, 255);
+    background-color: rgba(255, 255, 255, 0.2);
+    backdrop-filter: blur(2px);
+    -webkit-backdrop-filter: blur(5px);
+    font-size: smaller;
+    border-radius: 2px;
+    box-shadow: 0 4px 30px rgba(0, 0, 0, 0.4);
+}
+
+.ebc3NewsWrapper::after{
+    content:"";
+    position:absolute;
+    inset:0;
+    content:"";
+    position: absolute;
+    inset: 0;
+      border: 5px solid rgb(194, 220, 232);
+    border-radius: inherit;
+    pointer-events: none;
+
+    animation: textBorderShimmer 4s ease-in-out infinite;
 }
 
 .ebc3NewsContainer{
     color: white;
     border-radius: 4px;
-    padding: 0;
-    margin:0;
     
     font-family: "BBH Bogle", sans-serif;
     
@@ -379,7 +398,7 @@
     flex-direction: column;
     align-items: center;
     position: relative;
-    
+    padding-bottom: 3%;
     z-index: 2;
     
     /* From https://css.glass */
@@ -538,7 +557,7 @@
     aspect-ratio: 1/1;
     z-index: 10;
 
-        translate: 0% 50%;
+        translate: 0% 47.5%;
         backdrop-filter: blur(2px);
     -webkit-backdrop-filter: blur(5px);
 
@@ -611,7 +630,8 @@
     display: flex;
     align-items: center;
     justify-content: center;
-    margin-top: 10%;
+        margin-top: 5%;
+
     margin-bottom: 0%;
 }
 .ecc3GameEntryIconWrapper{
