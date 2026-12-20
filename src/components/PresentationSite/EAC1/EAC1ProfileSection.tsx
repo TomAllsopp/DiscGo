@@ -36,8 +36,10 @@ function EAC1ProfileSection() {
             {/*This is the profile bio*/}
             <div className="skeuomorphProfileTextContainer w-100">
               <p className="m-0">
-                I Love Video Games! I Love Video Games! I Love Video Games! I
-                Love Video Games!
+                . . .<br />
+                . . .<br />
+                . . .<br />
+                . . .<br />
               </p>
             </div>
           </div>

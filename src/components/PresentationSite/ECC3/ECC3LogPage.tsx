@@ -7,7 +7,7 @@ import ECC3LargeLogSubmitButton from "./ECC3LargeLogSubmitButton";
 interface ECC3LogPageProps {
   logGameSRC: string;
   gameName: string;
-  gameScore: number;
+  gameScore: string;
   gameReview: string;
   gameDetailColour: string;
 }

@@ -27,11 +27,11 @@ function InterfaceEBC1() {
       <EBC1SearchBox />
       <EBC1NewsTab
         newsThumbnail1={newsThumbnailA}
-        newsText1="What to Expect from GTA 6 in 2027"
-        newsPublisher1="IGN"
+        newsText1=". . ."
+        newsPublisher1="  -  -"
         newsThumbnail2={newsThumbnailB}
-        newsText2="GTA 6 and Zelda Basically Carried THe US Gaming Industry Through November"
-        newsPublisher2="Gamespot"
+        newsText2=". . ."
+        newsPublisher2="  -  -"
       />
       <EBC1RecentGames recentGames={RecentGamesSSRCArray} />
       <SkeuomorphicFloatingMenu />

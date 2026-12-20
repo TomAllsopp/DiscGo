@@ -1,7 +1,7 @@
 import "../EAC2/EAC2.css";
 
 interface ECC2GameScoringBarProps {
-  score: number;
+  score: string;
 }
 
 function ECC2GameScoringBar({ score }: ECC2GameScoringBarProps) {

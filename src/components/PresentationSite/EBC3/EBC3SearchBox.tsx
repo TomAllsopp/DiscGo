@@ -4,7 +4,7 @@ function EBC3SearchBox() {
     <div className="eac3Container">
       <div className="ebc3SearchBox">
         {" "}
-        <div className="ebc3SearchBoxText">Search Here</div>
+        <div className="ebc3SearchBoxText">. . .</div>
       </div>
     </div>
   );

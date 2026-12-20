@@ -26,7 +26,7 @@ function InterfaceEAC2({ showLog = true }: EAC2Props) {
         endPaddingSize={0}
       >
         {" "}
-        Activity{" "}
+        . . .{" "}
       </EAC2ListSection>
       <EAC2ListSection
         gameSRC1="https://images.launchbox-app.com/6729485f-ae47-4915-8dd7-2b1584050d4b.jpg"
@@ -34,7 +34,7 @@ function InterfaceEAC2({ showLog = true }: EAC2Props) {
         gameSRC3="https://gamesdb-images.launchbox-app.com/r2_9419f74b-19f9-4d00-9d2d-1ffa650c893f.jpg"
         endPaddingSize={30}
       >
-        Ranking
+        . . .
       </EAC2ListSection>
       {showLog && <FlatFloatingMenu />}
     </div>

@@ -21,7 +21,7 @@ function EBC2NewsTab({
     <div className="eac2Container">
       <div className="ebc2NewsContainer">
         <div className="row mt-2">
-          <div className="ebc2NewsBoxText">News</div>
+          <div className="ebc2NewsBoxText">. . .</div>
         </div>
         <div className="row ebc2NewsWrapper">
           <div className="col-5">

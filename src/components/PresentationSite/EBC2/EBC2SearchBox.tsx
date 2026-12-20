@@ -5,7 +5,7 @@ function EBC2SearchBox() {
     <div className="eac2Container">
       <div className="ebc2SearchBox">
         {" "}
-        <div className="ebc2SearchBoxText">Search Here</div>
+        <div className="ebc2SearchBoxText">. . .</div>
       </div>
     </div>
   );

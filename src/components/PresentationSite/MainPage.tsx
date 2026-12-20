@@ -33,13 +33,20 @@ function MainPage() {
           <br />
           <br />
           The questionnaire for this website is expected to take around 35
-          minutes and should speed up as question format should become familiar
-          throughout the form.
+          minutes and should speed up as the question more format should become
+          familiar throughout the form.
           <br />
           <br />
           This demonstration website will function better on wide-screen devices
           (Tablets, PCs and Laptops)due to the comparitive nature of the
           questionnaire.
+          <br />
+          <br />
+          For the purposes of providing more effective data many visual elements
+          have been removed from the following interface examples. This will
+          appear as [...] across the interfaces, and simply just demonstrates a
+          placeholder, doing this will allow for your interpretations of the
+          intreface to be more centered around design.
           <br />
           <br />
           Thank you for your time!
@@ -48,7 +55,7 @@ function MainPage() {
       <div className="row mt-5 mb-4">
         <MainPageSectionBlocks bIsHeading={true}>
           {" "}
-          Interface Example A
+          Interface Examples A
         </MainPageSectionBlocks>
       </div>
       <div className="row">
@@ -73,7 +80,7 @@ function MainPage() {
       <div className="row mt-5 mb-4">
         <MainPageSectionBlocks bIsHeading={true}>
           {" "}
-          Interface Example B
+          Interface Examples B
         </MainPageSectionBlocks>
       </div>
       <div className="row">
@@ -97,7 +104,7 @@ function MainPage() {
       <div className="row mt-5 mb-4">
         <MainPageSectionBlocks bIsHeading={true}>
           {" "}
-          Interface Example C
+          Interface Examples C
         </MainPageSectionBlocks>
       </div>
       <div className="row">

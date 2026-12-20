@@ -27,7 +27,7 @@ function InterfaceEAC3({ showLog = true }: EAC3Props) {
           endPaddingSize={0}
         >
           {" "}
-          Activity{" "}
+          . . .{" "}
         </EAC3ListSection>
         <EAC3ListSection
           gameSRC1="https://images.launchbox-app.com/6729485f-ae47-4915-8dd7-2b1584050d4b.jpg"
@@ -35,7 +35,7 @@ function InterfaceEAC3({ showLog = true }: EAC3Props) {
           gameSRC3="https://gamesdb-images.launchbox-app.com/r2_9419f74b-19f9-4d00-9d2d-1ffa650c893f.jpg"
           endPaddingSize={30}
         >
-          Ranking
+          . . .
         </EAC3ListSection>
         {showLog && <GlassFloatingMenu />}
       </div>
