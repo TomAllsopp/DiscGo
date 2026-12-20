@@ -1,6 +1,7 @@
 import MainPageSectionBlocks from "./MainPageSectionBlocks";
 import MainPageDescriptionBlock from "./MainPageDescriptionBlock";
 import InterfaceExampleBlock from "./InterfaceExampleBlock";
+import "../../designs/MainPage/MainPage.css";
 //
 import InterfaceEAC1 from "./EAC1/InterfaceEAC1";
 import InterfaceEAC2 from "./EAC2/InterfaceEAC2";
@@ -14,7 +15,7 @@ import InterfaceECC3 from "./ECC3/InterfaceECC3";
 
 function MainPage() {
   let questionnaireLink =
-    "https://forms.cloud.microsoft/Pages/DesignPageV2.aspx?origin=NeoPortalPage&subpage=design&id=8nivV33IZkS3u2tsyZ7RJJnJfHSy3UJMmvc-aAwX4hFUOEM5WjNES0NCT1ZNNFNRVElLWUNQV1Y2Ti4u";
+    "https://forms.cloud.microsoft/Pages/ResponsePage.aspx?id=8nivV33IZkS3u2tsyZ7RJJnJfHSy3UJMmvc-aAwX4hFUOEM5WjNES0NCT1ZNNFNRVElLWUNQV1Y2Ti4u";
 
   return (
     <div className="mainPageMobileScalingFix">
@@ -33,7 +34,7 @@ function MainPage() {
             go back and forth between the resources.
             <br />
             <br />
-            The questionnaire for this website is expected to take around 35
+            The questionnaire for this website is expected to take around 30
             minutes and should speed up as the question more format should
             become familiar throughout the form.
             <br />
