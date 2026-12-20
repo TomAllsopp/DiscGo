@@ -704,8 +704,7 @@
     display: flex;
     flex-direction: column;
     
-    width: 90%;
-    height: 7.5%;
+    width:90%;
     align-items: center; 
 
     font-size: smaller;
@@ -746,8 +745,7 @@
     position: relative;
     
     width: 50px;
-    height: 50px;
-    
+    scale:1.2;    
     border-radius: 100px;
     
     align-content: center;
@@ -755,7 +753,7 @@
     text-align: center;
     
     z-index: 5;
-    translate: 190% -13%;
+    translate: 180%;
     
     box-shadow: 0px 5px 4px rgba(0, 0, 0, 0.3);
     aspect-ratio: 1/1;
