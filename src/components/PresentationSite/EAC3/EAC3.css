@@ -355,7 +355,7 @@
 }
 
 .ebc3NewsBoxText{
-    font-size: xx-large;
+    font-size: large;
     z-index: 2;
 }
 .ebc3NewsWrapper{
@@ -500,7 +500,7 @@
     backdrop-filter: blur(2px);
     -webkit-backdrop-filter: blur(5px);
     border: 1px solid rgba(255, 255, 255, 0.3);
-    font-size: xx-large;
+    font-size: large;
     border-radius: 30px;
     margin-top: 20%;
     margin-bottom: 5%;
@@ -599,7 +599,7 @@
     
     height: 150px;
     
-    font-size: medium;
+    font-size: small;
     
     position: relative;    
     padding: 10% 5%;
@@ -617,7 +617,6 @@
 }
 
 .ecc3ReviewText{
-
     opacity: .7;
 }
 
@@ -709,6 +708,8 @@
     height: 7.5%;
     align-items: center; 
 
+    font-size: smaller;
+
     border-radius: 30px;
 
     position: relative;
@@ -739,6 +740,8 @@
     backdrop-filter: blur(2px);
     -webkit-backdrop-filter: blur(5px);
     border: 1px solid rgba(255, 255, 255, 0.3);
+
+    font-size: smaller;
 
     position: relative;
     aspect-ratio: 1/1;

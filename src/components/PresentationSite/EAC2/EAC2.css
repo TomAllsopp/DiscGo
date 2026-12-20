@@ -296,7 +296,7 @@
 }
 
 .ebc2NewsBoxText{
-    font-size: xx-large;
+    font-size: large;
     z-index: 2;
 }
 .ebc2NewsWrapper{
@@ -429,7 +429,7 @@
     
     color: rgb(255, 255, 255);
         background-color: #066d6a;
-    font-size: xx-large;
+    font-size: large;
     border-radius: 8px;
     margin-top: 20%;
     margin-bottom: 5%;
@@ -535,10 +535,10 @@ background-color: rgba(1,1,1,.35);
     margin: 5%;
     margin-bottom: 0;
     border-radius: 8px;
-    
     height: 150px;
+        font-size: small;
     
-    font-size: medium;
+
     
     position: relative;
         padding: 10% 5%;
@@ -546,6 +546,8 @@ background-color: rgba(1,1,1,.35);
 
 .ecc2ReviewText{
     opacity: .8;
+        font-size: smaller;
+    
     color: #000;
 }
 
