@@ -532,7 +532,7 @@
     linear-gradient(rgba(255, 255, 255, 0.1), rgba(255, 255, 255, 0.1)),
     url("https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTYR_ksK3buGPFgLbvySRM73PowXqFzyOmowwWqvIDap1JjUfs_nio3Bniu&s=10");
     background-size: 100% 1.5rem;
-    line-height: 1.5rem;
+    line-height: 1.6rem;
     
     padding: 9.8% 5%;
 }
@@ -551,6 +551,7 @@
 .ecc1ReviewText{
     color: #000;
     opacity: .5;
+        font-size: smaller;
 }
 
 .ecc1LogText{

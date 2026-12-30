@@ -18,7 +18,7 @@ function EAC3ProfileSection() {
           <div className="row m-0">
             {/*This is the profile name*/}
             <div className="glassProfileTextContainer w-100">
-              <h4 className="m-0">MarioFan02</h4>
+              <h4 className="m-0">. . .</h4>
             </div>
           </div>
           <div className="row m-0 flex-grow-1">

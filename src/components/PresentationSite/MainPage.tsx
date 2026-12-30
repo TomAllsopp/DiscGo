@@ -28,27 +28,28 @@ function MainPage() {
         </div>
         <div className="row">
           <MainPageDescriptionBlock buttonLink={questionnaireLink}>
-            Welcome to a study focused around, how the application of different
+            Welcome to a study focused around how the application of different
             User Interface Design Philosophies can effect the User Experience.
             This website is paired with a questionnaire that will require you to
             go back and forth between the resources.
             <br />
             <br />
             The questionnaire for this website is expected to take around 30
-            minutes and should speed up as the question more format should
-            become familiar throughout the form.
+            minutes, and should speed up as its format will become more familiar
+            the further you progress into the form.
             <br />
             <br />
             This demonstration website will function better on wide-screen
             devices (Tablets, PCs and Laptops)due to the comparitive nature of
-            the questionnaire.
+            the questionnaire. However, for mobile devies has been zoomed out to
+            better fit the interfaces on screen.
             <br />
             <br />
-            For the purposes of providing more effective data many visual
+            For the purposes of providing more effective data, many text-based
             elements have been removed from the following interface examples.
-            This will appear as [...] across the interfaces, and simply just
-            demonstrates a placeholder, doing this will allow for your
-            interpretations of the intreface to be more centered around design.
+            These will appear as [...] / "Placeholder" across the interfaces,
+            doing this will allow for your interpretations of the intreface to
+            be more centered around design.
             <br />
             <br />
             Thank you for your time!
